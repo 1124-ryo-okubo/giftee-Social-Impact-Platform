@@ -1,0 +1,15 @@
+---
+description: コーディング規約（PRD §32, §37, §38, §26）
+globs: ["**/*.ts", "**/*.tsx"]
+---
+- TypeScript strict。any 禁止。
+- UI は shadcn/ui + Tailwind + Lucide。絵文字を UI に使わない。独自 CSS は最小限。
+- グラフは Recharts。色はデザイントークン（PRD §32 のパレット）経由。色だけで状態を伝えず、アイコンとテキストを併用する。
+- 金額は整数の sen 単位（または Decimal）で保持し、表示時のみ整形する。float で残高計算しない。通貨表示は MYR / RM（日英共通）。
+- 日時は Asia/Kuala_Lumpur で統一する。
+- 文字列は i18n/en.json・ja.json に集約し、コンポーネントにハードコードしない。デフォルトは English。言語切替で現在の画面・組織・プログラム・入力中データを維持する。
+- 取引・資金台帳・監査ログは追記型。過去レコードを上書きしない。決済は冪等にする。
+- 組織ID によるデータ分離とサーバー側検証を行う。Role Switcher は Demo Mode 専用。
+- National QR 連携は integrations/national-qr の Adapter 経由のみ。Mock と Live を分離し、本番 API を推測して実装しない。
+- フォーム検証は React Hook Form + Zod。表は TanStack Table。
+- コメントは「なぜ」だけ書く。

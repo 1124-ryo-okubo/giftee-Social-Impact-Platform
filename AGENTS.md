@@ -1,0 +1,31 @@
+# AGENTS.md
+
+giftee Social Impact Platform のインタラクティブ Web デモを構築するリポジトリ。
+Cursor / Claude Code 共通の指示。要件の正本は `docs/PRD.md`（Master PRD v1.0）。
+
+## 最初に読むもの
+1. `docs/PRD.md`（要件。§1 の優先順位: 本PRD > Business Strategy > NQR HTML > 合理的仮説）
+2. `.cursor/rules/`（常に優先して従う）
+3. `reference/`（NQR プロトタイプ HTML・Business Strategy。**上書き禁止**）
+
+## 進め方
+- PRD §42 の Phase 順に進める。画面数より End-to-End フローの動作を優先する。
+- 各 Phase は「動く」状態で終える。設計書だけで終わらない。
+- 仮定は明示する。参照できなかった資料を確認済みとして扱わない。
+- 実装・動作確認していない機能を完成と報告しない（PRD §46）。
+
+## ブートストラップ（初回のみ）
+ルート直下に Next.js が未作成の場合、最初に作る。
+`create-next-app` は docs/ 等があると競合するため、一時ディレクトリに生成して統合する。
+スタックは PRD §37（Next.js / TypeScript / Tailwind / shadcn/ui / Lucide / Recharts / React Hook Form / Zod / TanStack Table / next-intl / Prisma + SQLite / Vitest / Playwright）。
+ディレクトリ構成は PRD §39 に従い、ルート直下に `app/`, `components/`, `modules/`, `integrations/`, `i18n/`, `prisma/`, `tests/` を置く。
+
+## コマンド（ブートストラップ後に package.json へ定義）
+- `npm run dev` / `npm run build` / `npm run lint`
+- `npm run test`（Vitest）/ `npm run e2e`（Playwright）
+- `npm run db:seed` / `npm run demo:reset`
+
+## 報告
+- 通常の作業完了: 「できたこと／確認方法／未対応」の3点を日本語で簡潔に。
+- 最終納品: PRD §46 の報告項目に従う。
+- 共有は公開 URL のみ。仕様・決定事項・ログは Notion または GitHub に集約する。

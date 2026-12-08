@@ -1,0 +1,21 @@
+---
+description: プロジェクト概要と作業の進め方
+alwaysApply: true
+---
+# giftee Social Impact Platform
+マレーシア市場向け Multi-tenant Social Impact SaaS の、インタラクティブなデモ Web アプリ。
+要件の正本は docs/PRD.md。優先順位は PRD §1（本PRD > Business Strategy > NQR HTML > 合理的仮説）。
+
+## 範囲
+- 対象は Social Impact Platform のみ。Zakat 2.0・Waqf・PTPTN・EPF・Tabung Haji・通常の Reward・一般福利厚生の giftee pass は対象外（PRD §3）。
+- Merchant Scan・Customer-presented QR・SKU 単位制御は実装しない（PRD §23）。
+
+## 進め方
+- PRD §42 の Phase 順。各 Phase は実際に動く状態で終える。画面数より End-to-End の連動を優先する。
+- 各画面は共通データから算出する。KPI・残高・チャートをハードコードしない（PRD §36, §40）。
+- 大きな変更の前に方針を3行で示す。仮定は明示する。
+- 決定事項は docs/adr/ に ADR を1ファイルで残す。
+
+## 構成
+- PRD §39 のルート直下構成（app/, components/, modules/, integrations/national-qr/, i18n/, prisma/, reference/, tests/）。
+- reference/ の元資料は上書きしない。

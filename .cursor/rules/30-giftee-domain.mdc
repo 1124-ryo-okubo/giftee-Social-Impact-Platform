@@ -1,0 +1,13 @@
+---
+description: giftee 事業のドメイン用語と表記
+alwaysApply: true
+---
+## 表記
+- AEON（EONではない）／Soft Space（2語）／TADA／DuitNow QR・National QR／giftee Box（小文字g）
+
+## 用語・ルール
+- 流通額は Invoice ではなく Delivery Date（配送日）基準で計上する。
+- 主要KPIは GMV ではなく GP（粗利）。デモの収益表示でも GP を主指標にする。
+- 退蔵益（breakage）は前向きなシグナルとして扱う。
+- Social Impact Platform は National QR 事業の一領域。Zakat 2.0 とは資金・契約・会計を分離して表現する。
+- 基盤は5層で説明する: Business Applications / Social Impact Platform / National QR Platform / Payment Infrastructure / Merchant Network。
