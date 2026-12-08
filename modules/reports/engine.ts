@@ -116,6 +116,8 @@ export function resolvePeriod(period: ReportPeriod, asOfIso: string): ResolvedPe
     case "this_year": return range(`${today.slice(0, 4)}-01-01`, `${today.slice(0, 4)}-12-31`);
     case "ytd": return range(`${today.slice(0, 4)}-01-01`, today);
     case "custom": {
+      // ダッシュボードのドリルダウンは ISO 日時（ミリ秒）で同じ期間を渡す。日付のみの場合は MYT の日単位。
+      if (period.from?.includes("T") && period.to?.includes("T")) return { fromMs: Date.parse(period.from), toMs: Date.parse(period.to), label: `${period.from.slice(0, 10)} – ${period.to.slice(0, 10)}` };
       const from = period.from ?? today, to = period.to ?? today;
       return range(from <= to ? from : to, from <= to ? to : from);
     }

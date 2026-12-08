@@ -144,3 +144,15 @@ test("blank report and unsupported dimension produce a warning instead of invent
   assert.ok(!doc.elements.some((e) => e.kind === "chart"));
   assert.ok(getTemplate("rc01"));
 });
+
+import { createSchedule, runScheduleNow } from "./schedules.ts";
+import { EXPORTS } from "./lifecycle.ts";
+test("schedule Run Now creates a report awaiting review and an export-history entry; donors cannot schedule", () => {
+  const repo = new Repository(new MemoryStore(), ORG);
+  const s = createSchedule(repo, "admin", PROG, { templateId: "rc02", frequency: "monthly", period: { preset: "last_month" }, language: "ja", recipientUserIds: ["u-1"], outputFormat: "pdf", reviewRequired: true, createdBy: "Aisha" }, NOW);
+  const r = runScheduleNow(repo, "admin", s.id, rctx(), NOW);
+  assert.equal(r.status, "under_review");
+  assert.equal(r.language, "ja");
+  assert.equal(repo.list(EXPORTS).length, 1);
+  assert.throws(() => createSchedule(repo, "donor", PROG, { templateId: "rc02", frequency: "weekly", period: { preset: "all" }, language: "en", recipientUserIds: ["u"], outputFormat: "csv", reviewRequired: false, createdBy: "x" }, NOW), ReportError);
+});
