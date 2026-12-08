@@ -44,6 +44,7 @@ export function Wallet({ showOwner = true, compact = false }: { showOwner?: bool
   const [pin1, setPin1] = useState("");
   const [pin2, setPin2] = useState("");
   const [claimId, setClaimId] = useState<string | null>(null);
+  const [claimedSen, setClaimedSen] = useState(0);
   const [failKyc, setFailKyc] = useState(false);
   const [merchant, setMerchant] = useState<DemoMerchant>(DEMO_MERCHANTS[0]);
   const [amount, setAmount] = useState("50");
@@ -65,6 +66,7 @@ export function Wallet({ showOwner = true, compact = false }: { showOwner?: bool
 
   function claimNow() {
     if (!gift) return;
+    setClaimedSen(gift.originalSen);
     recordAction(repo, def.defaultProgramId, { kind: "claim", creditId: gift.id });
     log("credit.claim", `${gift.id} ${formatRM(gift.originalSen)}`);
     go("claimed");
@@ -152,7 +154,7 @@ export function Wallet({ showOwner = true, compact = false }: { showOwner?: bool
             {btn(tt("Create PIN", "PINを作成"), () => { if (pin1.length !== 6) { setErr(tt("Enter 6 digits.", "6桁で入力してください。")); return; } if (pin1 !== pin2) { setErr(tt("PINs do not match.", "PINが一致しません。")); return; } if (pin1 !== DEMO_CONFIG.pin) { setErr(tt("Demo: please use 123456.", "デモでは123456を使用してください。")); return; } setProfile({ ...profile, registered: true, pinSet: true, name }); setPin1(""); setPin2(""); log("wallet.register", benId); if (gift && needsKyc(gift.originalSen, 0)) go("explain"); else go("decide"); }, { testId: "pin-next" })}</div> : null}
           {screen === "decide" ? <div><h3 className="text-lg font-bold">{tt("Claim check", "受け取り確認")}</h3><p className="text-sm text-muted">{tt("Checking your account, this gift and the balance limit.", "アカウント・このギフト・残高上限を確認します。")}</p>{btn(tt("Add to wallet", "ウォレットに追加"), decide, { testId: "decide-next" })}</div> : null}
           {screen === "limit" ? <div><h3 className="text-lg font-bold">{tt("Wallet limit reached", "ウォレットの上限に達しました")}</h3><p className="text-sm">{tt(`A wallet can hold up to ${formatRM(DEMO_CONFIG.maxBalanceSen)} (demo setting). The gift stays pending.`, `ウォレットの上限は${formatRM(DEMO_CONFIG.maxBalanceSen)}です（デモ設定）。ギフトは保留のままです。`)}</p>{btn(tt("Back", "戻る"), () => go("home"))}</div> : null}
-          {screen === "claimed" ? <div><h3 className="text-lg font-bold" data-testid="claimed-title">{tt("Added to your wallet", "ウォレットに追加しました")}</h3><p className="text-3xl font-bold tabular-nums" data-testid="claimed-amount">{gift ? formatRM(gift.originalSen) : ""}</p>{btn(tt("Go to wallet", "ウォレットへ"), () => go("home"), { testId: "to-home" })}</div> : null}
+          {screen === "claimed" ? <div><h3 className="text-lg font-bold" data-testid="claimed-title">{tt("Added to your wallet", "ウォレットに追加しました")}</h3><p className="text-3xl font-bold tabular-nums" data-testid="claimed-amount">{formatRM(claimedSen)}</p>{btn(tt("Go to wallet", "ウォレットへ"), () => go("home"), { testId: "to-home" })}</div> : null}
           {screen === "home" ? <div>
             <p className="text-xs text-muted">{tt("Eligible spending balance", "利用可能な残高")}</p>
             <p className="text-3xl font-bold tabular-nums" data-testid="wallet-balance">{formatRM(total)}</p>
