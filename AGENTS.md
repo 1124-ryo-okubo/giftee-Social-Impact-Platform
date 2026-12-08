@@ -4,9 +4,10 @@ giftee Social Impact Platform のインタラクティブ Web デモを構築す
 Cursor / Claude Code 共通の指示。要件の正本は `docs/PRD.md`（Master PRD v1.0）。
 
 ## 最初に読むもの
-1. `docs/PRD.md`（要件。§1 の優先順位: 本PRD > Business Strategy > NQR HTML > 合理的仮説）
-2. `.cursor/rules/`（常に優先して従う）
-3. `reference/`（NQR プロトタイプ HTML・Business Strategy。**上書き禁止**）
+1. `docs/change-requests/`（変更要求。**PRD に優先**。現在 v1.1: ユースケースポータル・組織ダッシュボード・Report Studio）
+2. `docs/PRD.md`（要件。§1 の優先順位: 本PRD > Business Strategy > NQR HTML > 合理的仮説）
+3. `.cursor/rules/`（常に優先して従う）
+4. `reference/`（NQR プロトタイプ HTML・Business Strategy。**上書き禁止**）
 
 ## 成果物
 - 成果物は **Next.js アプリとして公開 URL（Vercel）で動くもの**。単体の HTML ファイルは成果物にしない。
@@ -30,9 +31,10 @@ Cursor / Claude Code 共通の指示。要件の正本は `docs/PRD.md`（Master
 - 画面から使う側は、これらの関数を呼ぶだけにする。残高・判定・手数料を画面側で再実装しない。
 - 制約: 相対 import は `.ts` 拡張子付き、型は `import type`、`enum` と `namespace` は使わない（Node の型除去だけで `node --test` が動くため）。Next.js 側の tsconfig には `allowImportingTsExtensions: true` が必要。
 - テスト: `node --test "modules/**/*.test.ts"`（現在 41件）。Vitest 導入後も、このテストは同じ内容で通ること。
-- 追加済み: `catalog`（7モデル・65ユースケース、EN/JA）、`demo/seed`（固定シードの受益者ウォレット）、`i18n`（en/ja 辞書）、Phase 1 画面（`app/page.tsx` → `components/demo/hub.tsx` + `payment-simulator.tsx`）。テストは 41件。
-- Phase 1 の状態: ハブ（モデル選択・ユースケース検索・フロー）と支払シミュレーター（成功／拒否／MCC不明／返戻）が動く。Next.js ビルド自体は未検証（この環境は npm 不可）。最初の Vercel ビルドで確認する。
-- 未実装: 組織ダッシュボード、Beneficiary Wallet（NQRの React 移植）、Brand Studio、Repository 層（組織ID分離）、National QR Mock Adapter、Presenter モード、65ユースケースのテンプレート、Vitest/Playwright、localStorage 共通ストア。
+- 追加済み: `catalog`（7モデル・65ユースケース、EN/JA）、`catalog/registry`（Use Case Registry: 分類・既定組織・既定ロール・ワークスペース経路・フィルター）、`demo/seed`、`i18n`（en/ja）。テストは 47件。
+- 変更要求 v1.1 の Phase 1（ナビゲーション再設計）: 初期ページ `/` = Use Case Portal（65カード、事業モデル別、検索・4フィルター、Grid/List、お気に入り、最近見た）。カード選択で `/workspace/{organizationId}/programs/{programId}/overview` へ遷移。他組織の ID では「見つかりません」を表示。ワークスペースは組織コンテキストと決済ルールのプレビューのみ（ダッシュボード本体は未実装）。
+- Next.js ビルド自体はこの環境では未検証（npm 不可）。Vercel のビルドで確認する。
+- 未実装（v1.1 の Phase 2 以降）: 組織ダッシュボード、7モデル別ダッシュボード設定、Metric Engine、User Switcher、ダッシュボード編集、Report Studio（11共通+32専用テンプレート、65プリセット）、PDF/XLSX/CSV 出力、National QR ウォレット連動、Brand Studio、Repository 層（組織ID分離）、65ユースケースのデモデータ、Vitest/Playwright、docs（v1.1 §40）。
 
 ## コマンド（ブートストラップ後に package.json へ定義）
 - `npm run dev` / `npm run build` / `npm run lint`

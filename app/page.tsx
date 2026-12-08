@@ -1,5 +1,5 @@
-import { Hub } from "../components/demo/hub.tsx";
+import { Portal } from "../components/demo/portal.tsx";
 
 export default function Page() {
-  return <Hub />;
+  return <Portal />;
 }
