@@ -1,18 +1,22 @@
 # ADR 0001: 初期技術スタックとリポジトリ構成
 
-- 状況: Social Impact Platform の Web デモを、外部有料サービスなしで起動でき、公開 URL で共有できる形で作る。要件は docs/PRD.md §37・§39。
+- 状況: Social Impact Platform の Web デモを、外部サービスや DB なしで起動でき、公開 URL で共有できる形で作る。要件は docs/PRD.md §37・§39。データはすべてダミー（架空）でよい（Ryo 確認済み 2026-12-08）。
 - 決定:
   - Next.js / React / TypeScript / Tailwind / shadcn/ui / Lucide / Recharts
   - React Hook Form + Zod、TanStack Table、next-intl
-  - Next.js Route Handlers + サービス層 + Repository パターン（Modular Monolith）
-  - Prisma + SQLite（将来 PostgreSQL へ移行可能な構造）
+  - **DB は使わない**。ダミーデータは固定シードから決定的に生成する TypeScript コード（`modules/*/seed`）で持つ。
+  - 状態は1つの共通ストアに集約し、ブラウザ（localStorage）に保存する。組織ダッシュボードと受益者 Wallet は同じストアを読み書きする（Side-by-side で同一タブ内連動）。Demo Reset はストアをシードから再生成する。
+  - データアクセスは Repository 層（インターフェース）経由に限定する。画面から直接ストアを触らない。将来 Prisma + Postgres へ差し替えられる。
+  - 組織IDによるデータ分離・ロール権限・台帳の追記型・決済の冪等性は、Repository 層とサービス層で実装する（PRD §30, §38, §26）。DB の有無で省略しない。
+  - Next.js Route Handlers は、National QR Mock Adapter など、サーバー側に置く意味のある処理にだけ使う。
   - Vitest / Playwright
-  - 1リポジトリ = 1アプリ。PRD §39 のルート直下構成を採用する（`apps/<demo-name>/` 方式は採らない）。
+  - 1リポジトリ = 1アプリ。PRD §39 のルート直下構成を採用する（`apps/<demo-name>/` 方式は採らない）。`prisma/` は作らない。
 - 先行リポジトリ（ryo.giftee.malaysia）の暫定ルールからの変更:
   - 初期言語は日本語ではなく English（PRD §5）
-  - データは型付きモックではなく Prisma + seed（PRD §36, §37）
   - 金額は number(RM) ではなく整数 sen（PRD §26）
-- 影響: デプロイ先は Vercel。Vercel のサーバーレスでは SQLite のファイルが永続化されないため、公開 URL では SQLite を使えない。
-- 要確認（デプロイ用 DB）: 次のどちらかを選ぶ。未決定のうちは Prisma の接続先を環境変数で切り替えられる構造にしておく。
-  - A（推奨案）: Vercel + Neon（Postgres・無料枠）。訪問者ごとに DemoSession を分け、Demo Reset は自分のセッション分だけ戻す。ローカルも Neon の dev ブランチを使い、DB エンジンを1つに揃える。
-  - B: 外部 DB なし。起動時に seed から生成した状態を、セッション単位でメモリ上に持つ。再起動や別インスタンスで状態が消える。公開 URL の動作確認には足りるが、複数人で同時に見せる用途には弱い。
+  - データは画面ごとの型付きモックではなく、共通シードから算出（PRD §36）
+- PRD §37 からの変更: Prisma + SQLite を採用しない（Vercel では SQLite が永続化されないため）。PRD は既存環境に合わせた調整を認めている。
+- 影響:
+  - 状態はブラウザごとに独立する。別の端末・別ブラウザのデモ状態は共有されない。公開 URL を開いた人は、それぞれ初期データから始まる。
+  - 「複数人が同じデモ状態を見る」「サーバー側で組織間のアクセス拒否を検証する」要件が出た場合は、Postgres（Neon 等）を追加する別 ADR で判断する。
+  - デプロイ先は Vercel。環境変数は不要で、`npm run build` が通れば公開できる。

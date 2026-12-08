@@ -22,13 +22,13 @@ Cursor / Claude Code 共通の指示。要件の正本は `docs/PRD.md`（Master
 ## ブートストラップ（初回のみ）
 ルート直下に Next.js が未作成の場合、最初に作る。
 `create-next-app` は docs/ 等があると競合するため、一時ディレクトリに生成して統合する。
-スタックは PRD §37（Next.js / TypeScript / Tailwind / shadcn/ui / Lucide / Recharts / React Hook Form / Zod / TanStack Table / next-intl / Prisma / Vitest / Playwright）。DB は公開 URL で動かすため、ADR 0001 の「要確認（デプロイ用 DB）」に従う（Vercel では SQLite は使えない）。
-ディレクトリ構成は PRD §39 に従い、ルート直下に `app/`, `components/`, `modules/`, `integrations/`, `i18n/`, `prisma/`, `tests/` を置く。
+スタックは PRD §37（Next.js / TypeScript / Tailwind / shadcn/ui / Lucide / Recharts / React Hook Form / Zod / TanStack Table / next-intl / Vitest / Playwright）。**DB は使わない**（Prisma/SQLite なし）。データはダミーで、固定シードから生成する TypeScript と、localStorage に保存する共通ストアで持つ。Repository 層経由でのみアクセスする（ADR 0001）。
+ディレクトリ構成は PRD §39 に従い、ルート直下に `app/`, `components/`, `modules/`, `integrations/`, `i18n/`, `tests/` を置く（`prisma/` は作らない）。
 
 ## コマンド（ブートストラップ後に package.json へ定義）
 - `npm run dev` / `npm run build` / `npm run lint`
 - `npm run test`（Vitest）/ `npm run e2e`（Playwright）
-- `npm run db:seed` / `npm run demo:reset`
+- `npm run demo:reset`（ストアをシードから再生成。アプリ内の Demo Reset と同じ処理）
 
 ## 報告
 - 通常の作業完了: 「できたこと／確認方法／未対応」の3点を日本語で簡潔に。
