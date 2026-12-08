@@ -20,7 +20,9 @@ reference/               元資料（NQR プロトタイプ HTML、Business Stra
 AGENTS.md / CLAUDE.md    エージェント共通指示
 ```
 
-アプリ本体（app/, components/, modules/, integrations/, i18n/, tests/）は PRD §39 の構成で、ブートストラップ時に作成する。
+アプリ本体: `app/`（Next.js）、`components/`（demo, wallet）、`modules/`（業務ロジック・テスト付き）、`i18n/`、`tests/smoke/`。
+詳細ドキュメント: `docs/USE_CASE_REGISTRY.md` `ORGANIZATION_DASHBOARDS.md` `DASHBOARD_METRICS.md` `REPORT_STUDIO.md` `REPORT_TEMPLATE_CATALOG.md` `REPORT_DATA_DEFINITIONS.md` `USER_ROLES.md` `DEMO_GUIDE.md` `NATIONAL_QR_INTEGRATION.md` `WHITE_LABEL.md` `LIMITATIONS.md`。
+テスト: `node --test "modules/**/*.test.ts"`。日本語PDF用フォントの再生成: `python3 scripts/build-pdf-font.py`（Noto Sans CJK JP, SIL OFL）。
 
 ## セットアップ
 
