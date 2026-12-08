@@ -17,7 +17,7 @@
     "viewDemo": "ユースケースを見る",
     "selected": "選択中",
     "step2Title": "ユースケースを選ぶ",
-    "step2Desc": "65のユースケースをテンプレートとして利用できます。",
+    "step2Desc": "想定する65のユースケースの一覧です。テンプレートは未実装です。",
     "searchLabel": "ユースケースを検索",
     "searchPlaceholder": "名称または番号で検索",
     "allModels": "すべての事業モデル",
