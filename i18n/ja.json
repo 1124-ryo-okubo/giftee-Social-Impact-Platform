@@ -1,0 +1,104 @@
+{
+  "app": {
+    "title": "giftee Social Impact Platform",
+    "tagline": "One Infrastructure. Multiple Funding Sources. Real Social Impact.",
+    "demoMode": "デモモード",
+    "demoData": "デモデータです。名称・金額・人物はすべて架空です。",
+    "reset": "デモデータをリセット",
+    "resetDone": "デモデータをリセットしました。",
+    "language": "言語",
+    "previewNote": "プレビュー版です。デモ入口と決済ルールのシミュレーターは動作します。組織ダッシュボード、受益者ウォレット、ブランド設定、レポートは開発中です。"
+  },
+  "hub": {
+    "step1Title": "事業モデルを選ぶ",
+    "step1Desc": "組織がこのプラットフォームを使う7つの形です。",
+    "customers": "主な顧客",
+    "useCaseCount": "ユースケース {n}件",
+    "viewDemo": "ユースケースを見る",
+    "selected": "選択中",
+    "step2Title": "ユースケースを選ぶ",
+    "step2Desc": "65のユースケースをテンプレートとして利用できます。",
+    "searchLabel": "ユースケースを検索",
+    "searchPlaceholder": "名称または番号で検索",
+    "allModels": "すべての事業モデル",
+    "resultCount": "{n}件を表示中",
+    "noResults": "条件に合うユースケースがありません。",
+    "flowTitle": "プラットフォーム全体像",
+    "flowSteps": [
+      "支援原資",
+      "プログラム作成",
+      "支援対象者の登録",
+      "支援クレジットの発行・配布",
+      "National QR決済",
+      "精算・支援実績の報告"
+    ]
+  },
+  "sim": {
+    "title": "決済ルールのシミュレーター",
+    "desc": "支援対象者が、3つの支援クレジットを別々に持っています。それぞれ利用条件と原資を保ったままです。店舗と金額を選ぶと、どのクレジットが使えるかを確認できます。",
+    "mockNote": "模擬決済です。実際の資金移動は行われません。",
+    "walletTitle": "支援対象者の支援クレジット",
+    "totalActive": "支援の合計",
+    "eligibleHere": "この店舗で使える額",
+    "remaining": "残高",
+    "allowed": "利用できるカテゴリー",
+    "credits": {
+      "gov_food": "政府 食料支援",
+      "corp_medical": "企業 医療支援",
+      "ngo_mobility": "NGO 移動支援"
+    },
+    "groups": {
+      "groceries": "食料品",
+      "food_dining": "飲食",
+      "healthcare_pharmacy": "医療・薬局",
+      "fuel": "燃料",
+      "education_books": "教育・書籍",
+      "transportation": "交通",
+      "daily_essentials": "日用品",
+      "clothing": "衣料品",
+      "accommodation": "宿泊",
+      "utilities": "公共料金",
+      "general_retail": "一般小売",
+      "other": "その他"
+    },
+    "merchantLabel": "店舗",
+    "merchants": {
+      "supermarket": "地域スーパーマーケット",
+      "pharmacy": "地域薬局",
+      "petrol": "ガソリンスタンド",
+      "restaurant": "地域レストラン",
+      "bookstore": "書店",
+      "electronics": "家電量販店",
+      "unknown": "MCC不明の加盟店"
+    },
+    "mcc": "MCC",
+    "mccUnknown": "取得できません",
+    "amountLabel": "金額（RM）",
+    "payButton": "支払う",
+    "reverseLast": "直前の決済を取り消す",
+    "resetWallet": "クレジットをリセット",
+    "resultTitle": "結果",
+    "none": "決済はまだありません。",
+    "status": {
+      "successful": "成功",
+      "declined": "拒否",
+      "pending": "保留",
+      "failed": "失敗",
+      "reversed": "取消済み",
+      "partially_reversed": "一部取消"
+    },
+    "decline": {
+      "INVALID_AMOUNT": "0より大きい金額を入力してください。",
+      "NO_CREDIT": "支援クレジットが見つかりません。",
+      "PROGRAM_INACTIVE": "プログラムが有効ではありません。",
+      "NOT_CLAIMED": "支援がまだ受け取られていません。",
+      "CREDIT_EXPIRED": "支援クレジットの有効期限が切れています。",
+      "MCC_UNKNOWN": "店舗のカテゴリーを判定できませんでした。用途制限付きのクレジットは安全のため拒否されます。",
+      "MCC_RESTRICTED": "この店舗のカテゴリーは、保有する支援クレジットの対象外です。",
+      "INSUFFICIENT_BALANCE": "この店舗で使える残高が足りません。",
+      "PROVIDER_DECLINED": "決済事業者が決済を拒否しました。"
+    },
+    "paidFrom": "支払元",
+    "balanceUnchanged": "残高は変わりません。"
+  }
+}

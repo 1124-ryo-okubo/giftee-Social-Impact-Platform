@@ -29,8 +29,10 @@ Cursor / Claude Code 共通の指示。要件の正本は `docs/PRD.md`（Master
 - `money`（整数 sen・RM 表示・料率）、`mcc`（MCC マスター・判定・ポリシー階層）、`expiry`（MYT の期限計算）、`credits`（支援枠ごとの残高・Claim・決済・Pending・返戻・失効・追記型台帳・冪等性）、`finance`（原資集計・手数料・ポイント換算）。
 - 画面から使う側は、これらの関数を呼ぶだけにする。残高・判定・手数料を画面側で再実装しない。
 - 制約: 相対 import は `.ts` 拡張子付き、型は `import type`、`enum` と `namespace` は使わない（Node の型除去だけで `node --test` が動くため）。Next.js 側の tsconfig には `allowImportingTsExtensions: true` が必要。
-- テスト: `node --test "modules/**/*.test.ts"`（現在 34件）。Vitest 導入後も、このテストは同じ内容で通ること。
-- 未実装: 65ユースケースのテンプレート、シードデータ、Repository 層（組織ID分離）、National QR Mock Adapter、i18n 辞書、すべての画面。
+- テスト: `node --test "modules/**/*.test.ts"`（現在 41件）。Vitest 導入後も、このテストは同じ内容で通ること。
+- 追加済み: `catalog`（7モデル・65ユースケース、EN/JA）、`demo/seed`（固定シードの受益者ウォレット）、`i18n`（en/ja 辞書）、Phase 1 画面（`app/page.tsx` → `components/demo/hub.tsx` + `payment-simulator.tsx`）。テストは 41件。
+- Phase 1 の状態: ハブ（モデル選択・ユースケース検索・フロー）と支払シミュレーター（成功／拒否／MCC不明／返戻）が動く。Next.js ビルド自体は未検証（この環境は npm 不可）。最初の Vercel ビルドで確認する。
+- 未実装: 組織ダッシュボード、Beneficiary Wallet（NQRの React 移植）、Brand Studio、Repository 層（組織ID分離）、National QR Mock Adapter、Presenter モード、65ユースケースのテンプレート、Vitest/Playwright、localStorage 共通ストア。
 
 ## コマンド（ブートストラップ後に package.json へ定義）
 - `npm run dev` / `npm run build` / `npm run lint`
