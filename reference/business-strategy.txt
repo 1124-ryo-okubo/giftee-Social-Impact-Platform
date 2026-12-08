@@ -1,0 +1,2459 @@
+Business Strategy & Investment Discussion
+giftee SocialImpact Platform
+National QRを活用したマレーシア社会支援インフラ事業構想
+giftee Malaysia
+December 2026
+Internal Discussion Material / Confidential
+gifteeSocial ImpactPlatform
+資金提供者
+NGO財団
+支援対象者
+加盟店
+QR決済PayNet
+
+Chapter 01  |  Executive Summary & Business Vision
+Executive Summary
+出典・注記：市場規模は公開情報と事業計画上の仮説の組み合わせ。数値は経営計画上の検討仮説であり、確定値ではない。
+2
+事業計画上の仮説
+公開情報で確認済み
+既に存在する社会支援原資を、National QRで必要な人の購買まで届ける流通インフラを作る
+事業機会
+政府支援、企業CSR、財団、NGO、個人寄付等の社会支援原資は既に存在する。課題は配分から利用報告までの非効率さ。
+提供価値
+National QRで、支援原資の配布・利用・精算・報告までをデジタルで一気通貫に提供する。
+競争優位性
+National QR、既存法人顧客、Reward・Loyalty基盤を組み合わせる。専用QRの設置を要しない設計を目指す。
+初期重点事業
+Corporate CSR
+NGO & Foundation
+Loyalty Points Donation
+事業ポテンシャル仮説
+RM100M〜300M
+優先顧客群の対象市場
+RM60M
+FY30 Base Case GMV
+RM2.8M
+FY30 年間収益
+RM1.4M
+FY30 概算事業利益
+公開情報（予算額）、事業計画上の仮説（SAM/SOM/GMV/収益/利益）を区別。FY30利益RM1.4Mは本部開発費・共通費配賦・減価償却・税務を未反映の簡易値であり、確定EBITDAではない。
+
+Chapter 01  |  Executive Summary & Business Vision
+市場機会、giftee既存資産、National QR基盤の3つが重なる地点で、Social Impact Platformが成立する
+出典・注記：giftee社内資料（National QR Gift 社内説明資料、2026年8月）。National QRの機能は開発・技術検証の進捗に依存する。
+3
+事業計画上の仮説
+giftee社内で確認済み
+Market Opportunity
+既存の社会支援予算
+キャッシュレス支援の普及
+支援原資の透明性向上へのニーズ
+giftee Existing Assets
+既存法人顧客
+Reward事業・eGift発行
+ポイント交換・API連携
+National QR Infrastructure
+既存QR加盟店ネットワーク
+デジタル決済・残高管理
+支援クレジット・利用実績データ
+Social Impact Platform
+原資の配分・発行・用途制御・決済・精算・報告を、一つの基盤で提供する
+National QRで対応可能とする機能（残高管理、支援クレジット等）は現時点で検証・開発中のものを含む。Fit-Gapは Appendix E 参照。
+
+Chapter 01  |  Executive Summary & Business Vision
+Social Impact PlatformはNational QR事業の一領域。Zakat 2.0とは資金・契約・会計を分離する
+出典・注記：giftee Malaysia事業構想（社内）。Reward事業は2026年10月の再編後、DPP（Digital Platform Partner）経由中心。Waqfは将来の検討領域。
+4
+giftee社内で確認済み
+giftee Malaysia
+Reward Business
+法人向けデジタルギフト・eVoucher。DPP経由中心に集約
+National QR Business
+B2Egiftee pass
+FinancialContributionPTPTN / EPFTabung Haji
+Social ImpactPlatform（本資料の対象）
+Zakat 2.0（別事業）
+完全に分離
+共通技術基盤
+Issuance
+Balance Management
+Payment
+Rule Engine
+Reporting
+Zakat 2.0は別事業。技術基盤（Issuance/Balance/Payment/Rule Engine/Reporting）は共通化可能性があるが、資金・契約・会計・ガバナンスは完全に分離する。
+
+Chapter 02  |  Market Opportunity & Market Sizing
+社会支援資金は8工程で流れる。gifteeは中核の4工程を自社で担う
+出典・注記：giftee事業構想（社内）。各工程の担い手は想定であり、パートナー契約の確定を前提としない。
+5
+事業計画上の仮説
+1
+原資提供
+企業・政府・財団個人・ポイント事業者
+2
+資金調達寄付募集
+NGO・財団寄付プラットフォーム
+3
+支援対象者の選定
+NGO・自治体財団
+4
+支援原資の配分
+giftee
+5
+支援クレジット発行
+giftee
+6
+実際の購買・決済
+対象者・加盟店National QR
+7
+資金精算
+決済パートナーPayNet
+8
+利用・成果レポート
+giftee（利用実績）NGO（社会的成果）
+自社で担う中核（工程4〜6）
+工程8
+giftee が自社で担う領域
+原資の配分、支援クレジットの発行、用途制御、決済連携、レポーティング。原資の調達や受益者の選定は、企業・NGO・財団などのパートナーと分担する。
+自社担当：原資配分、支援クレジット発行、用途制御、決済連携、レポーティング。Partner：原資提供、寄付募集、受益者選定、資金精算（ライセンス決済事業者）。
+
+Chapter 02  |  Market Opportunity & Market Sizing
+各ステークホルダーが抱える課題は、原資の配分から利用までの不透明さに集約される
+出典・注記：giftee事業仮説。顧客ヒアリング（Q1 FY27予定）で検証する。
+6
+今後確認が必要
+事業計画上の仮説
+ステークホルダー
+現状の課題
+gifteeによる解決方法
+企業
+CSR予算の使途と効果が見えにくい
+利用実績データをダッシュボードで提供
+政府
+配布・精算・監査の運用負荷が大きい
+配布から監査レポートまでを一元化
+財団
+助成金が受益者の購買に届いたか追えない
+用途制御付き支援クレジットで追跡
+NGO
+受益者管理、現物配布、精算の運営負荷
+受益者登録・配分・精算照合を自動化
+個人寄付者
+寄付金がどう使われたか分からない
+利用実績を寄付者向けレポートで共有
+支援対象者
+現金・現物では購買の選択肢が限られる
+承認店舗で必要な物を自分で選べる
+加盟店
+支援利用の専用端末・登録が負担になる
+既存のQR決済のまま受け付けられる設計を目指す（要検証）
+課題は事業仮説であり、企業10社・NGO/財団5団体・ポイント事業者5社のヒアリングで検証する（Slide 49）。
+
+Chapter 02  |  Market Opportunity & Market Sizing
+社会支援の公的・民間原資は数十億RM規模。ただし定義が異なり、単純合算はできない
+出典・注記：MOF Budget 2027（2026年10月9日、Bernama/The Star/Malay Mail報道）、Wiki Impact Bursa Top 20（2025年版）、Bernama（2026年2月5日）、Selangor州予算（2026年11月13日）。*財団値は事前調査値で再確認中。
+7
+今後確認が必要
+公開情報で確認済み
+RM16B
+FY2027 STR・SARA予算
+約RM3.3B
+FY2027 JKM社会福祉支援
+RM6.85B超
+2025年 SARA実利用額
+RM361.42M
+大手上場20社 FY2024Community Investment
+RM230M*
+調査対象財団の年間資金規模
+約RM218.3M
+Selangor州 FY2027 選定支援プログラム
+規模感の比較（RM Million）
+STR・SARA
+16,000
+JKM社会福祉
+3,300
+SARA実績
+6,850
+調査対象・年度・定義が異なるため単純合算しない。政府予算全額をgiftee の獲得可能市場とはしない。
+注意：調査対象・対象年度・定義が異なるため合算しない。政府予算全額をgifteeの獲得可能市場として扱わない。財団RM230Mは事前調査値で出典の再確認が未了。
+
+Chapter 02  |  Market Opportunity & Market Sizing
+STR・SARA予算は2年で6割増の RM16B。ただしMyKasihの既存市場であり、直接の獲得対象ではない
+出典・注記：MOF Pre-Budget Statement 2027（2026年8月18日）、Bernama（2026年2月5日、10月9日）、The Vibes（2025年11月）。2024年のRM10Bは2026年予算の前年比較としてMOF/政府発表を参照。
+8
+公開情報で確認済み
+RM10B
+2024
+RM15B
+2026
+RM16B
+2027
+STR・SARA 予算（RM Billion）
+2025年 SARA 実利用額
+RM4.8B定期SARA
+RM2.05B超一時金SARA
+合計 RM6.85B 超
+STR
+現金給付。使途に制限なし。
+SARA
+MyKad経由の用途限定型。MyKasihが運営。
+STR＝現金給付、SARA＝MyKad経由の用途限定型支援（14→15カテゴリー）。SARAはMyKasihシステムで運営されており、gifteeが直接獲得できる市場ではない。SARA実利用額＝定期RM4.8B（STR受給者）＋一時金RM2.05B超。
+
+Chapter 02  |  Market Opportunity & Market Sizing
+上場大手20社のCommunity InvestmentはRM361M。ただしQR化できる原資はその一部に限られる
+出典・注記：Wiki Impact「Bursa Top 20: Who's The Most Charitable?」2025年版（2026年1月公開、FY2024）。社会貢献支出全体であり、現金支援やQR転換可能額とは一致しない。
+9
+公開情報で確認済み
+FY2024 Community Investment（RM Million）
+Tenaga Nasional
+63.78
+SD Guthrie
+55.40
+Maybank
+48.74
+Telekom Malaysia
+39.79
+YTL Corporation
+37.01
+Maxis
+5.29
+PPB Group
+3.59
+CelcomDigi
+2.32
+RM361.42M
+上場大手20社の合計（FY2024）
+この金額は社会貢献支出全体。現金支援やNational QRへ転換可能な額とは同一ではない。
+20社合計RM361.42M（前年RM381.81Mから微減）。個社数値はWiki Impactの公表値。Community Investmentは現物・現金等を含む社会貢献支出全体の定義。
+
+Chapter 02  |  Market Opportunity & Market Sizing
+教育・福祉が支出の55%。そのうちQR化できる原資は、基本ケースでRM69M と見込む
+出典・注記：用途別構成比は事前調査値（Wiki Impact等に基づく。出典の再確認が必要）。QR化可能割合は事業計画上の仮説。教育＋福祉＝361.42×54.6%≒RM197.3M。
+10
+事業計画上の仮説
+今後確認が必要
+54.6%
+教育＋福祉
+教育  37.9%
+環境  19.4%
+福祉  16.7%
+スポーツ  2.5%
+その他  23.5%
+教育＋福祉 約RM197.3M を試算の母数とする
+シナリオ
+QR化可能割合
+原資
+Conservative
+20%
+RM39.5M
+Base
+35%
+RM69.1M
+Upside
+50%
+RM98.7M
+公開情報：20社合計RM361.42Mgiftee推計：用途別構成比とQR化可能割合は仮説。営業ヒアリングで検証する。
+公開情報と giftee の推計仮説を区別。QR化可能割合（20/35/50%）は営業ヒアリングで検証する仮説。
+
+Chapter 02  |  Market Opportunity & Market Sizing
+財団・NGOの原資は一定規模あるが、個人寄付の全国総額は信頼できる統計がなく、確定値にしない
+出典・注記：財団値は事前調査値（出典再確認中）。個人寄付：Ampersand Advisory/InsightZClub「Charity in Malaysia 2026」（FMT 2026年4月1日報道）、CAF World Giving Report 2026。
+11
+公開情報で確認済み
+今後確認が必要
+財団・NGO市場
+RM230M*
+調査対象財団の年間資金規模
+RM3B*
+累計の慈善資金支出
+70%*
+企業資金・寄付を受ける財団の割合
+*事前調査値。出典の再確認が未了のため、ヒアリングで確認する。
+個人寄付市場
+Malaysia の家庭・個人の寄付額は、典型的にRM200〜500（2026年調査）
+2026年のラマダンに寄付を予定する人は82%
+信頼性・透明性への懸念が寄付行動を変えつつある
+Zakatを除く個人寄付の全国総額は確定値なし。所得比率による推計は、定義・重複・宗教寄付の混在により参考値に留める。
+Zakatを除外した個人寄付市場の全国総額は確認できる統計がなく、確定値を作らない。所得比率からの推計を行う場合は、寄付者定義・所得定義・重複・宗教寄付の混在等の限界を明記して参考扱いとする。
+
+Chapter 02  |  Market Opportunity & Market Sizing
+Selangor州のFY2027支援プログラムは合計RM218M。既存制度の置換でなく、補完と共同支援を狙う
+出典・注記：Selangor州予算2027（2026年11月13日提出）。BINGKAS・Skim Air Darul Ehsan・Bantuan Rumah Kitaの金額は事前調査値で再確認が必要。Smart Sewa 62.1、ISS 20、BSS 5、Mama Kerja 5、Saring 2.2は報道で確認。
+12
+今後確認が必要
+公開情報で確認済み
+BINGKAS*
+100M
+Skim Smart Sewa
+62.1M
+Iltizam Selangor Sihat
+20M
+Skim Air Darul Ehsan*
+20M
+Bantuan Sihat Selangor
+5M
+Mama Kerja
+5M
+Bantuan Rumah Kita*
+4M
+Selangor Saring
+2.2M
+合計 RM218.3M（*は金額の再確認が必要）
+留意点
+BINGKASは既存の運営・決済スキームあり
+MyKad利用への移行方針は最新情報を再確認
+giftee の狙い
+補完決済
+新規支援プログラム
+企業CSRとの共同支援
+BINGKASには既存運営・決済スキームが存在。MyKad利用への移行方針は最新情報を再確認。既存のSelangor州向け営業案件と重複しないよう、営業は既存担当と調整する。
+
+Chapter 02  |  Market Opportunity & Market Sizing
+ポイント寄付と加盟店協賛は、基本ケースで各RM4M。いずれも積み上げ型の事業仮説である
+出典・注記：事業計画上の仮説（Bottom-up）。市場実績ではない。GMV＝導入事業者数×年間交換額（案件数×単価）×寄付交換比率。
+13
+事業計画上の仮説
+Loyalty Points Donation
+シナリオ
+導入事業者
+年間交換額/社
+寄付交換比率
+GMV
+Conservative
+10
+RM10M
+0.5%
+RM0.5M
+Base
+20
+RM20M
+1.0%
+RM4M
+Upside
+30
+RM30M
+2.0%
+RM18M
+Merchant Sponsored Giving
+シナリオ
+スポンサー
+年間案件/社
+案件単価
+GMV
+Conservative
+10
+1
+RM50K
+RM0.5M
+Base
+20
+2
+RM100K
+RM4M
+Upside
+30
+3
+RM200K
+RM18M
+Conservative
+0.5M
+Base
+4M
+Upside
+18M
+Conservative
+0.5M
+Base
+4M
+Upside
+18M
+Loyalty: 10×RM10M×0.5%=RM0.5M、20×RM20M×1.0%=RM4M、30×RM30M×2.0%=RM18M。Merchant: 10×1×RM50K=RM0.5M、20×2×RM100K=RM4M、30×3×RM200K=RM18M。
+
+Chapter 02  |  Market Opportunity & Market Sizing
+優先顧客群のSAMはRM100M〜300M。FY30のSOM目標は、SAMの約3割と高い獲得率を前提とする
+出典・注記：事業計画上の仮説。NGO・財団の独立原資は重複を50%控除。政府支援・個人寄付チャネルは営業対象原資の仮説。単位：RM Million。
+14
+事業計画上の仮説
+TAM広義の社会支援原資数百億RM規模の可能性（確定合計は未算定）
+SAMRM100M〜300MQR支援に適合する優先顧客群
+SOMFY30 GMVRM30〜90M（Base 60M）
+RM Million
+Cons.
+Base
+Upside
+大手企業CSR
+39.5
+69.1
+98.7
+NGO・財団独立原資
+17.3
+28.8
+46.0
+新規公共支援
+30.0
+60.0
+100.0
+個人寄付チャネル
+10.0
+20.0
+35.0
+ポイント寄付
+0.5
+4.0
+18.0
+加盟店協賛
+0.5
+4.0
+18.0
+合計
+97.8
+185.9
+315.7
+FY30 SOM／SAM＝約29〜32%。高い獲得率のため、営業対象顧客の追加と市場拡大を前提とする。
+SAM合計：97.8／185.9／315.7。FY30 SOM（GMV）RM30M／60M／90M に対し、獲得率は約31%／32%／29%。この高さは、営業対象顧客の追加と市場の拡大を前提とする。TAM（広義の社会支援原資）は数百億RMの可能性があるが、全国の非Zakat市場の確定合計は未算定。
+
+Chapter 03  |  Competitive Landscape & Winning Strategy
+競合は工程ごとに分かれ、gifteeは「配分から決済・報告」の流通工程で差別化する
+出典・注記：各社公式サイト・報道に基づくgifteeの整理（2026年12月時点）。工程の担当範囲は概略で、機能の詳細は未確認を含む（Appendix B）。
+15
+今後確認が必要
+公開情報で確認済み
+原資提供
+資金調達
+対象者選定
+配分
+発行
+購買決済
+精算
+報告
+GoBarakah（支援金配布）
+MyKasih／SARA（公的生活支援）
+BINGKAS（州政府支援）
+Impakrintas（Social Exchange）
+GlobalSadaqah・Kitafund
+GivingHub・Sedunia・sumbangan
+DuitNow・銀行振込・eWallet
+giftee構想
+濃い色の帯は担当範囲（概略）。giftee構想は開発予定を含み、現行実績ではない。
+カテゴリー：支援金配布・用途制御＝GoBarakah／公的生活支援インフラ＝MyKasih・SARA／州政府支援＝BINGKAS／Social Exchange＝Impakrintas／Islamic Social Finance＝GlobalSadaqah／クラウドファンディング＝Kitafund／デジタル寄付＝GivingHub・Sedunia・sumbangan.com／直接給付＝DuitNow・銀行振込・eWallet。
+
+Chapter 03  |  Competitive Landscape & Winning Strategy
+GoBarakahは、eVoucherで企業CSRを受益者の購買につなぐ最重要の直接競合
+出典・注記：GoBarakah公式・PayNet（2025年12月30日）、Tenity（2025年4月11日）、NewsHub Asia、HLB（2025年3月）。*社内ヒアリング情報で未確認。年間GMV・売上・加盟店数・法人契約料率は非公表・未確認。
+16
+今後確認が必要
+公開情報で確認済み
+運営企業
+Gobarakah Tech Sdn Bhd
+顧客
+企業CSR、財団、NPO、金融機関
+公開事例
+PayNet（Sabah洪水支援）、HLISB、SOKONG
+出資
+Tenityが2025年に出資
+受賞
+FIKRAtech London 2024ほか3賞
+料金
+発行手数料2%*（未確認）
+GMV・加盟店数
+非公表・未確認
+寄付者企業・個人
+GoBarakaheVoucher発行
+受益者
+Vendor（専用QR）
+精算
+OTP等*
+利用報告
+受益者への配布方法（WhatsApp・メール・OTP）、専用QR、Vendor規模は公式情報で再確認が必要。
+支援原資・資金の流れ
+決済指示・取引
+情報・レポート
+精算・返戻
+示唆：企業CSRと受益者の購買をつなぐ構造は、gifteeの構想と同型。差別化は加盟店接続と既存Reward基盤で作る。
+運営企業：Gobarakah Tech Sdn Bhd（LC Wakaful Digital Sdn BhdはImpakrintas運営の完全子会社）。公開導入事例・パートナー：Grab、Hong Leong Islamic Bank、PayNet、MYDIN、AEON、SOKONG（Yayasan Malaysiakini）。受賞：FIKRAtech London 2024（Expanding Financial Inclusion）ほか計3賞。配布方法（WhatsApp・メール・OTP）、専用QR、Vendor Network規模、未利用資金の管理は公式情報での再確認が必要。
+
+Chapter 03  |  Competitive Landscape & Winning Strategy
+GoBarakahは、規制下のSocial Exchange「Impakrintas」を子会社経由で持ち、調達から配布まで揃えつつある
+出典・注記：NST（2026年2月12日）、TechNode（2026年2月19日）、The Edge（2026年10月2日）、Rajah & Tann（2025年）。両サービスの実際のシステム連携は確認できていない。
+17
+今後確認が必要
+公開情報で確認済み
+Gobarakah Tech グループ
+UpstreamImpakrintas
+寄付募集・NPOへの資金調達
+NPO審査と情報開示
+DownstreamGoBarakah
+eVoucher発行・配布
+利用管理・精算
+運営：LC Wakaful Digital（Gobarakah Techの完全子会社）
+時系列
+2026年2月12日
+SCが運営事業者に選定
+2月17〜19日
+NPO向け開始・サービス発表
+2026年5月25日
+正式ローンチイベント
+経営への示唆：競合は資金調達から配布までをカバーするポートフォリオを持ちつつある。gifteeは募集機能ではなく、National QRを活用した流通インフラで差別化する必要がある。
+LC Wakaful Digital Sdn Bhd（LCWD）はGobarakah Tech Sdn Bhdの完全子会社。SCは2026年2月12日にLCWDを国内初のSocial Exchange運営者に選定（CMSA s76A）。NPOへの掲載手数料は8%（The Edge報道）。両サービスの実際のシステム連携は未確認で、断定しない。
+
+Chapter 03  |  Competitive Landscape & Winning Strategy
+MyKasihは、MyKad認証と商品単位の制御で公的支援を運営する、最大規模の既存インフラ
+出典・注記：Bernama（2026年2月5日・12日）、MOF（2025年）、The Star（2026年2月6日）。商品SKU数など一部の指標は最新の一次情報で再確認が必要。
+18
+今後確認が必要
+公開情報で確認済み
+政府・企業寄付者
+MyKasih支援基盤
+対象者認証MyKad
+参加加盟店
+対象商品のバーコード確認
+決済・利用実績管理
+RM6.85B超
+2025年 SARA実利用額
+10,000以上
+参加店舗（2026年2月）
+15
+対応商品カテゴリー
+MyKasihの強み
+政府との関係、大規模な運営実績
+MyKad認証、商品単位の厳密な制御
+スマートフォン不要、全国の参加小売店
+gifteeにとっての示唆
+商品単位の厳格な制御が必要な支援は、MyKasihに明確な優位性がある。
+加盟店単位で制御できる生活支援・飲食・教育・地域店舗・短期CSR案件に、gifteeの参入余地がある。
+MyKasih FoundationはSARAのMyKasihシステムを運営。対象者はMyKadで認証し、参加店舗でバーコード確認により対象商品のみ購入できる（14→15カテゴリー）。2026年2月時点の参加店舗は約10,000。2025年SARA実利用額RM6.85B超（定期RM4.8B＋一時金RM2.05B超）。
+
+Chapter 03  |  Competitive Landscape & Winning Strategy
+その他の競合は主に寄付募集の領域。流通機能を持たない先は、協業先にもなりうる
+出典・注記：各社公式サイト、Vulcan Post、The Edge、TheCrowdSpace（2026年12月時点）。GlobalSadaqah・sumbangan.comの料金は事前調査値で未再確認。詳細はAppendix B。
+19
+今後確認が必要
+公開情報で確認済み
+競合
+主なモデル
+料金（公開）
+配布・利用制御
+gifteeとの関係
+Impakrintas
+SC規制下のSocial Exchange
+NPO掲載手数料8%
+GoBarakahと同グループ
+寄付募集は競合せず。同グループのため協業は限定的
+GlobalSadaqah
+イスラム系寄付PF
+7.5%*
+未確認
+資金調達側。流通機能を提供する協業余地
+Kitafund
+医療・人道クラウドファンディング
+管理5%＋決済3%
+未確認
+募集後の配分で協業余地
+GivingHub
+NGO向け寄付PF
+6.5%（決済込み）
+未確認
+NGO接点として協業余地
+Sedunia
+寄付・ボランティアPF
+3%＋決済2%
+未確認
+寄付チャネルとして協業余地
+sumbangan.com
+デジタル寄付
+5%または最低料金*
+未確認
+寄付チャネルとして協業余地
+銀行振込・eWallet
+汎用の直接送金・給付
+決済手数料のみ
+使途制御なし
+直接給付が代替手段。使途制御が差別化
+協業可能性は事業仮説であり、先方の意向は未確認。
+
+Chapter 03  |  Competitive Landscape & Winning Strategy
+機能比較（1/2）：受益者管理から用途制御まで、確認済みの機能は競合ごとに異なる
+出典・注記：公開情報に基づくgiftee整理。「未確認」は存在しないことを意味しない。giftee列は構想・開発予定を含み、現行実績ではない。
+20
+今後確認が必要
+公開情報で確認済み
+比較項目
+GoBarakah
+MyKasih
+Impakrintas
+一般寄付PF
+giftee構想
+個人寄付募集
+？
+△
+●
+●
+◇
+法人CSR
+●
+●
+●
+△
+◇
+NGO・財団対応
+●
+－
+●
+●
+◇
+政府支援
+？
+●
+－
+－
+◇
+受益者管理
+●
+●
+－
+－
+◇
+支援クレジット発行
+●
+●
+－
+－
+◇
+残高管理
+？
+●
+－
+－
+◇
+部分利用
+？
+●
+－
+－
+◇
+加盟店制御
+●
+●
+－
+－
+◇
+業種制御
+？
+●
+－
+－
+◇
+商品単位制御
+？
+●
+－
+－
+－
+●
+対応確認済み
+△
+一部・条件付き
+？
+未確認
+－
+対象外
+◇
+giftee開発予定
+凡例：●対応確認済み／△一部対応・条件付き／？未確認／－対象外／◇giftee開発予定。競合の既存機能とgifteeの構想を同等に扱わない。MyKasih列：参加店舗でのバーコード照合による商品単位制御は公開情報（MOF等）に基づく。giftee：ポイント交換・API（Reward基盤）は既存、National QR関連は開発・技術検証中。
+
+Chapter 03  |  Competitive Landscape & Winning Strategy
+機能比較（2/2）：gifteeの優位性は、構想を実現できた場合に成立する
+出典・注記：公開情報に基づくgiftee整理。「未確認」は存在しないことを意味しない。giftee列は構想・開発予定を含み、現行実績ではない。
+21
+今後確認が必要
+公開情報で確認済み
+比較項目
+GoBarakah
+MyKasih
+Impakrintas
+一般寄付PF
+giftee構想
+National QR対応
+？
+－
+－
+－
+◇
+ポイント交換連携
+？
+－
+－
+－
+●
+API
+？
+－
+－
+－
+●
+White-label
+？
+●
+？
+？
+◇
+スマホ不要の利用
+●
+－
+？
+－
+◇
+取引レポーティング
+？
+●
+●
+△
+◇
+社会的成果レポート
+？
+？
+●
+－
+－
+資金調達規制上の登録
+？
+？
+●
+－
+－
+公開料金
+？
+●
+●
+●
+△
+大規模運営実績
+？
+？
+－
+△
+△
+●
+対応確認済み
+△
+一部・条件付き
+？
+未確認
+－
+対象外
+◇
+giftee開発予定
+GoBarakahの未確認項目は公式情報・導入資料での確認が必要。giftee列の「公開料金」は未設定（3〜4%は検討仮説）。
+
+Chapter 03  |  Competitive Landscape & Winning Strategy
+公開されている手数料は3〜8%。料金だけでは優劣を断定できず、課金基準をそろえて比較する
+出典・注記：各社公式サイト・報道（2026年12月時点）。*事前調査値で未再確認。GoBarakah・MyKasihは非公表・未確認。giftee 3〜4%は事業計画上の仮説で、顧客との合意値ではない。
+22
+今後確認が必要
+事業計画上の仮説
+公開情報で確認済み
+公開料率の比較（%）
+Sedunia（＋決済2%）
+3.0%
+giftee（仮説 3〜4%）
+3.5%
+Kitafund（＋決済3%）
+5.0%
+sumbangan.com*
+5.0%
+GivingHub（決済込み）
+6.5%
+GlobalSadaqah*
+7.5%
+Impakrintas（NPO掲載）
+8.0%
+GoBarakah・MyKasihの料率は非公表・未確認
+比較前に確認する基準
+課金の基準額（寄付額・発行額・利用額）
+決済手数料の別立て・込み
+NPO負担か、寄付者負担か
+最低料金・上限・税の扱い
+掲載手数料と運営手数料の別
+比較の注意：課金基準（寄付額／発行額／利用額）、決済手数料の別立て、NPO負担か寄付者負担か、税抜・税込を統一して比較する。Kitafundは管理5%に決済3%が別途。Impakrintasの8%はNPOの掲載手数料。giftee 3〜4%は法人CSR向けの設計値で、中央値3.5%を図示。
+
+Chapter 03  |  Competitive Landscape & Winning Strategy
+National QRは、全国の加盟店接続を既存の決済網に頼れる点で、gifteeの差別化候補になる
+出典・注記：PayNet（2025年12月30日）、MyKasih（2026年2月）。DuitNowの接点数は公開情報。GoBarakahの専用網の規模は未確認。5条件はいずれも技術検証・PayNetとの確認が必要。
+23
+事業計画上の仮説
+今後確認が必要
+公開情報で確認済み
+DuitNow QR
+300万超の接点
+既存の決済網に接続
+MyKasih
+10,000超の参加店舗
+専用の商品制御網
+GoBarakah
+Vendor Network
+規模は未確認
+National QR活用の成立条件（5項目）
+既存の決済網上で支援クレジットを使える
+技術検証が必要
+MCC等による加盟店・業種単位の制御
+技術検証が必要
+支援資金と一般決済資金の分離
+技術検証が必要
+利用実績・精算の透明な報告
+技術検証が必要
+加盟店に追加の専用端末を求めない
+技術検証が必要
+どの条件も現時点では未検証。PayNet・パートナーとの確認結果で優位性を判断する。
+3つのネットワーク構造：①DuitNow QR（300万超の接点、既存の決済網に接続）／②MyKasih（10,000超の参加店舗、専用の商品制御）／③GoBarakah（Vendor Network、規模は未確認）。5条件はすべてgifteeの仮説であり、National QR上での用途制御（MCC等）の実現可否は技術検証が必要。
+
+Chapter 03  |  Competitive Landscape & Winning Strategy
+勝ち筋は「National QRを使った流通インフラ」。募集・専用網の競合とは別の領域で戦う
+出典・注記：giftee事業計画（仮説）。競合の機能は公開情報に基づく整理で、未確認を含む（Appendix B）。優位性は、構想と技術検証が実現した場合に成立する。
+24
+今後確認が必要
+事業計画上の仮説
+1
+Reward基盤
+ポイント交換・APIの既存資産を活用
+2
+加盟店接続
+National QRで全国の既存加盟店に接続
+3
+複数原資
+政府・CSR・NGO・個人の原資に対応
+4
+報告
+取引と社会的成果をまとめて可視化
+5
+パートナー
+PayNet等との協業で規制・決済を担保
+3つの戦い方
+対 GoBarakah
+専用網ではなく既存の決済網で加盟店を広げ、接続コストで差をつける
+対 MyKasih
+商品単位の制御は求めず、加盟店・業種単位の生活支援から入る
+対 寄付プラットフォーム
+競合せず、募集後の配分・決済・報告を担う協業先を目指す
+5つの優位性はいずれも仮説。競合に「ない」と断定せず、「確認できていない」と表現する。
+
+Chapter 04  |  Business Model & Use Cases
+事業全体図：多様な原資を一つの基盤で受け、National QRで受益者の生活に届ける
+出典・注記：giftee事業構想（事業計画上の仮説）。開発中・検討中の機能を含み、現行機能ではない。
+25
+今後確認が必要
+事業計画上の仮説
+CorporateCSR
+NGO /Foundation
+Government
+IndividualDonors
+LoyaltyPrograms
+Merchants /Sponsors
+giftee Social Impact Platform
+Client Mgmt
+Campaign Mgmt
+Beneficiary Mgmt
+Fund Mgmt
+Assistance Credit
+Rule Engine
+National QR
+Reporting
+低所得世帯
+学生・児童
+高齢者
+障がい者
+被災者
+その他対象者
+スーパー
+飲食店
+薬局
+教育関連店舗
+生活用品店
+地域店舗
+購買決済：National QR（加盟店で受益者が決済）
+NGO受益者選定
+Licensed PaymentPartner資金保全・精算
+PayNet決済ネットワーク
+資金提供者へのレポーティング
+giftee収益サービス料・手数料
+資金（緑）は資金提供者→giftee基盤→受益者へ流れ、受益者の決済（青）は加盟店で行われる。giftee収益（オレンジ）は資金提供者からのサービス料、取引手数料等で、支援原資とは別に受領する。NGOは受益者選定、Licensed Payment Partnerは資金保全・決済精算、PayNetは決済ネットワークを担う（体制は検討中）。
+
+Chapter 04  |  Business Model & Use Cases
+事業モデルは7つ。原資・契約先・収益の組み合わせが異なり、災害支援は横断型
+出典・注記：giftee事業構想（事業計画上の仮説）。契約先は想定であり、確定した契約ではない。
+26
+事業計画上の仮説
+Model
+事業
+原資
+契約先（想定）
+主な収益
+01
+Corporate CSR
+CSR予算
+企業
+導入費・利用手数料
+02
+NGO & Foundation
+寄付・助成金
+NGO・財団
+SaaS・運営費
+03
+Government
+公的支援予算
+政府・自治体
+導入・保守・取引料
+04
+Individual Giving
+個人寄付
+個人・NGO
+サービス料
+05
+Loyalty Points
+ポイント交換原資
+ポイント事業者
+発行・API手数料
+06
+Merchant Sponsored
+販促・協賛予算
+小売・FMCG
+キャンペーン費
+07
+Disaster Relief
+緊急支援原資
+政府・企業・NGO
+待機・稼働・取引料
+災害支援は独立した資金提供者区分ではなく、複数の原資を使える横断型事業でもある。
+災害支援（Model 07）は独立した資金提供者区分ではなく、政府・企業・NGO・個人が利用できる横断型の事業でもある。
+
+Chapter 04  |  Business Model & Use Cases
+Model 01 Corporate CSR：企業のCSR原資を、National QR型の支援クレジットとして発行する
+出典・注記：事業構想の試算例。実利用率・手数料率は仮説で、顧客との合意値ではない。未利用原資の扱いは契約で定める必要がある。
+27
+今後確認が必要
+事業計画上の仮説
+企業が拠出し、gifteeが対象者に支援枠を発行。対象者は承認加盟店で利用し、決済パートナーが加盟店へ精算する。
+企業（CSR原資）
+giftee支援枠を発行
+支援対象者
+National QR加盟店
+決済パートナー精算
+主なユースケース
+食料購入支援
+学用品支援
+医療支援
+地域生活支援
+高齢者支援
+障がい者支援
+祭事・季節支援
+従業員マッチング寄付
+ESGキャンペーン
+経済条件の例（RM）
+支援原資：100,000
+実利用率80%：実利用額 80,000
+利用手数料4%：手数料収入 3,200
+未利用原資：20,000
+初期導入費・固定料金は別途
+企業は支援原資とは別にサービス料を支払う設計。ステークホルダー：企業・giftee・NGO・対象者・決済パートナー・加盟店。計算：100,000×80%=80,000、×4%=3,200。
+
+Chapter 04  |  Business Model & Use Cases
+Model 02 NGO & Foundation：寄付・助成金の配分と管理を、業務プラットフォームで支える
+出典・注記：事業構想の試算例。手数料3%は仮説。Zakatは本資料の対象外（Zakat 2.0は別途検討）。
+28
+今後確認が必要
+事業計画上の仮説
+NGO・財団が保有する寄付金や助成金を、支援クレジットとして配分・管理する業務基盤を提供する。
+企業・個人寄付者
+NGO /Foundation
+gifteeNGO Platform
+Beneficiaries
+National QR加盟店
+主なユースケース
+毎月の食料支援
+貧困世帯支援
+孤児・児童支援
+難民・避難民支援
+ひとり親世帯支援
+住居困窮者支援
+医療支援
+奨学金・教育支援
+Sadaqah配布
+用途指定型助成金
+収益と試算例
+SaaS利用料／利用額連動手数料
+White-label・API連携費
+運営代行費・寄付者向けレポート
+例：月間実利用額RM100,000×3%＝月間取引収益 RM3,000
+固定料金は別途
+寄付者に対するレポーティングを付加価値とする。NGOの受益者選定を前提とし、giftee自身は受益者の資格判断をしない設計を検討。
+
+Chapter 04  |  Business Model & Use Cases
+Model 03 Government：政府・自治体の支援予算を、National QRで流通させる
+出典・注記：事業構想（仮説）。公共調達の要件、既存事業者との契約関係は確認が必要。
+29
+今後確認が必要
+事業計画上の仮説
+政府との契約に基づき対象者・予算・利用条件を設定。受益者がNational QRで決済し、利用状況と監査レポートを提供する。
+政府・州政府・自治体
+giftee条件設定・運用
+受益者
+National QR加盟店
+利用状況・監査レポート
+主なユースケース
+食料・生活必需品支援
+教育関連補助
+母子支援
+高齢者支援
+障がい者支援
+交通費補助
+若年層・就労支援
+地域限定支援
+公営住宅居住者支援
+地域店舗活性化
+収益と留意点
+初期導入費・年間システム利用料
+取引手数料・運用保守
+行政システム連携
+入札・公共調達の条件を考慮
+既存のSelangor州案件・既存事業者との契約関係を考慮
+政府案件は入札・調達ルールが前提。既存のSelangor州案件（STR等の仕組み）との関係と、既存事業者との契約を整理する必要がある。
+
+Chapter 04  |  Business Model & Use Cases
+Model 04 Individual Giving：個人の寄付を、National QRで実際の生活支援につなぐ
+出典・注記：事業構想（仮説）。税控除・領収書の主体、規制上の整理は未確認。
+30
+今後確認が必要
+事業計画上の仮説
+個人が目的を選んで寄付し、寄付金は適切な受領主体を通じてgifteeの支援クレジットとして利用される。
+IndividualDonor
+Giving Marketplace/ Partner
+寄付金受領主体
+gifteeAssistance Credit
+Beneficiary
+主なユースケース
+単発寄付
+毎月の継続寄付
+Sadaqah・Ramadan Giving
+家族支援・学生支援
+食事支援
+誕生日寄付
+記念・追悼寄付
+ギフトとしての寄付
+クラウドファンディング
+収益と留意点
+寄付者によるサービス料
+スポンサー費用・NGO利用料
+マッチング寄付運営費
+寄付金の受領・税控除・領収書発行の主体を明確にする
+初期は銀行・企業・既存寄付PFとのB2B2C連携を優先
+B2Cの直接集客より、銀行・企業・既存寄付プラットフォームとのB2B2C連携を優先。受領主体の明確化が前提。
+
+Chapter 04  |  Business Model & Use Cases
+Model 05 Loyalty Points：gifteeの既存Reward基盤を最も活かせる、ポイントの寄付モデル
+出典・注記：事業構想の試算例。3%は仮説。収益認識のタイミング、未利用原資の処理は未確定。
+31
+今後確認が必要
+事業計画上の仮説
+ポイント事業者の会員が、ポイントを社会支援ギフトとして寄付し、NGO・支援プログラムを通じて受益者の生活に届く。
+LoyaltyMember
+Bank / TelcoLoyalty Program
+gifteeSocial ImpactGift / API
+NGO・支援プログラム
+Beneficiary
+主なユースケース
+銀行ポイント
+クレジットカードポイント
+通信会社ポイント
+航空マイル
+小売ポイント
+失効前ポイントの任意寄付
+キャッシュバック寄付
+従業員Reward寄付
+ポイント事業者のマッチング寄付
+経済条件の例（RM）
+ポイント交換原資100の場合
+ポイント事業者負担：103
+社会支援原資：100
+giftee発行手数料：3（3%は仮説）
+発行時と利用時の収益化を区別する／未利用原資の処理は要整理
+発行時点で手数料を収益化する場合と、利用時点で収益化する場合を区別して設計する。支援クレジット未利用時の原資処理は契約・会計上の整理が必要。計算：100+3=103。
+
+Chapter 04  |  Business Model & Use Cases
+Model 06 Merchant Sponsored：企業の販促予算を、社会支援型の購買キャンペーンに転換する
+出典・注記：事業構想（仮説）。商品単位の制御は、POS・SKU連携の技術検証が必要。
+32
+今後確認が必要
+事業計画上の仮説
+FMCG・小売・飲食店のマーケティング・販促予算を、対象者が使える購買キャンペーンとして運営する。
+FMCG Sponsor/ Retailer
+giftee SponsoredGiving Campaign
+SelectedBeneficiaries
+ParticipatingMerchants
+主なユースケース
+Sponsored Meals
+Grocery Subsidy
+Nutrition Support
+Baby Care Support
+Hygiene Support
+School Supply Campaign
+Purchase-linked Giving
+Matching Contribution
+Community Merchant Program
+収益と留意点
+キャンペーン運営費・取引手数料
+スポンサー掲載費
+レポーティング
+商品単位の利用制御が必要な場合はPOS・SKU連携が必要
+National QR上での商品単位の制御可否は技術検証が必要
+MyKasihが商品単位の制御を実現している領域では劣後する可能性が高く、加盟店・業種単位のキャンペーンから入る想定。
+
+Chapter 04  |  Business Model & Use Cases
+Model 07 Emergency & Disaster Relief：緊急時に複数の原資を、迅速に配布できる態勢を持つ
+出典・注記：事業構想（仮説）。待機費用の水準は未設定。
+33
+今後確認が必要
+事業計画上の仮説
+災害・緊急時に、政府・企業・NGO・個人の支援原資を、事前登録した対象者へ迅速に配布する。
+政府・企業NGO・個人
+giftee緊急配布
+被災者（事前登録）
+地域加盟店（限定利用）
+主なユースケース
+洪水被災者支援
+緊急食料支援
+一時住居支援
+衣料品支援
+緊急医療支援
+災害後の生活再建
+地域緊急支援基金
+収益と設計上の前提
+年間待機費用・緊急時稼働費用
+取引手数料・運営費
+事前登録・地域限定・利用期限を設定
+通信・店舗営業が止まった場合、National QRは使えない
+現物支援を補完するモデルとして設計
+通信や店舗営業が停止している場合はNational QRが利用できないため、既存の現物支援の代替ではなく補完として位置付ける。
+
+Chapter 04  |  Business Model & Use Cases
+ユースケースは8つの支援用途に体系化でき、どの原資からも組み立てられる
+出典・注記：giftee事業構想。用途区分は事業計画上の整理。
+34
+事業計画上の仮説
+01
+Food & Nutrition
+食料品、食事、学校給食、栄養食品、乳幼児用食品、定期食料補助
+02
+Basic Living
+日用品、衣料、衛生用品、育児用品、家庭用品、高齢者・障がい者の生活支援
+03
+Education
+学用品、制服、教材、学生生活費、通学費、学費、奨学金、職業訓練
+04
+Healthcare & Wellbeing
+医薬品、診療費、健康診断、母子保健、リハビリ、介護用品
+05
+Housing & Utilities
+家賃、電気、水道、通信、住宅修繕、一時住居
+06
+Mobility & Employment
+交通費、燃料費、就職活動費、職業訓練、就労用品
+07
+Emergency & Recovery
+緊急食料、衣料、生活用品、避難費、生活再建
+08
+Community Development
+地域住民支援、地域加盟店支援、コミュニティ活動、季節・祭事支援
+用途カテゴリー8種：食料・栄養／基本生活／教育／医療・健康／住居・公共料金／移動・就労／緊急・復旧／地域振興。
+
+Chapter 04  |  Business Model & Use Cases
+用途と事業モデルの組み合わせ：ほとんどの用途は複数の原資から獲得できる
+出典・注記：giftee事業構想に基づく適合性の整理（事業計画上の仮説）。顧客・政府の意向を示すものではない。
+35
+事業計画上の仮説
+用途
+CSR
+NGO
+政府
+個人寄付
+ポイント
+協賛
+災害
+食料・栄養
+◎
+◎
+◎
+◎
+◎
+◎
+◎
+生活用品
+◎
+◎
+◎
+◎
+◎
+◎
+◎
+教育
+◎
+◎
+◎
+◎
+◎
+○
+○
+医療
+◎
+◎
+◎
+◎
+○
+○
+◎
+住居・公共料金
+○
+◎
+◎
+○
+○
+―
+◎
+移動・就労
+○
+○
+◎
+○
+○
+○
+○
+緊急・災害
+◎
+◎
+◎
+◎
+◎
+◎
+◎
+地域支援
+◎
+◎
+◎
+○
+○
+◎
+○
+◎
+適合性が高い
+○
+展開可能
+―
+優先度が低い
+一つのユースケースに対し、複数の原資提供者から支援資金を獲得できる可能性がある。
+◎適合性が高い／○展開可能／―優先度が低い。1つの用途に対し、複数の原資提供者から支援資金を獲得できる可能性がある。
+
+Chapter 05  |  Product, Technology & Operating Model
+支援原資の性質に応じて選べる、4つの支援クレジット商品
+出典・注記：giftee事業構想。画面・金額はすべて架空のモックアップで、開発済み機能ではない。
+36
+事業計画上の仮説
+Product A
+RM200
+汎用｜Digital Assistance Credit
+General Assistance Credit
+複数の承認カテゴリーで使える汎用生活支援型
+Product B
+RM150
+Food｜Digital Assistance Credit
+Category Restricted Credit
+食料・教育・医療など特定カテゴリーに限定
+Product C
+RM100
+指定店舗｜Digital Assistance Credit
+Merchant Restricted Credit
+特定店舗・チェーン・地域の店舗に限定
+Product D
+RM500
+合計｜Digital Assistance Credit
+Multi-purpose Assistance
+複数の用途別支援枠を個別に管理
+例：合計RM500
+Food RM200
+Education RM150
+Healthcare RM100
+Transport RM50
+資金提供者の目的と支援原資の性質に応じて、商品を選べるようにする。カテゴリー・店舗単位の制御がNational QR上でどこまで実現できるかは、Fit-Gapと技術検証で確認する。
+Product A 汎用生活支援型／B カテゴリー限定型／C 加盟店限定型／D 用途別複数枠型。Dの例：合計RM500＝Food 200＋Education 150＋Healthcare 100＋Transport 50。カテゴリー・店舗単位の制御の実現可否はFit-Gapと技術検証が必要。
+
+Chapter 05  |  Product, Technology & Operating Model
+受益者は、スマートフォンで受け取り、承認店舗でQRを読み取って使う
+出典・注記：giftee事業構想（想定フロー）。画面は架空のモックアップ。代替手段は未設計で、今後の検討課題。
+37
+今後確認が必要
+事業計画上の仮説
+支援クレジット
+残高
+RM200.00
+用途：生活支援（デモ）
+QR
+QRを読み取る
+利用履歴を見る
+1
+NGO・企業が受益者を登録
+2
+SMS・WhatsApp等で支援クレジットを受領
+3
+本人確認・支援枠を確認
+4
+承認店舗でQRを読み取る
+5
+利用条件を判定し決済
+6
+残高・履歴を確認
+設計上の課題（代替手段の検討が必要）
+高齢者・スマートフォンを持たない受益者への配布・利用手段
+通信環境が不十分な受益者への対応
+代替手段の方式・コストは今後の検証事項
+6ステップ：①NGO・企業による受益者登録→②SMS・WhatsApp等で支援クレジット受領→③本人確認・支援枠確認→④承認店舗でQR読み取り→⑤利用条件判定・決済→⑥残高・履歴確認。高齢者、スマートフォン非保有者、通信環境が不十分な受益者への代替手段は、事業設計上の主要課題。
+
+Chapter 05  |  Product, Technology & Operating Model
+National QRの資金・決済・精算フロー：確定した部分と未確定の部分を分けて示す
+出典・注記：giftee社内資料に基づく整理。YGGとの契約を除き、決済経路は提案・検証段階で、確定した仕様ではない。資金フロー（緑）と情報フロー（点線）は別に表示。
+38
+今後確認が必要
+事業計画上の仮説
+giftee社内で確認済み
+Corporate / NGO/ Government
+giftee MalaysiaRule Engine・台帳
+Licensed PaymentPartner：YGG（契約済）Soft Space/Fasspay（検討中の構成）
+PayNet決済ネットワーク
+資金提供者（請求先）
+Beneficiary
+Merchant
+Acquirer
+1
+2
+3
+4
+5
+7
+8
+9
+10
+支援原資
+1 支援原資の入金
+2 支援枠の発行
+3 QR読み取り
+4 決済認証
+5 加盟店・利用条件の判定
+6 支援枠の減算
+7 決済処理
+8 加盟店精算
+9 gifteeへの取引データ
+10 スポンサーへの請求
+11 取消・返戻
+12 未利用原資の返還・再配分
+支援原資・資金の流れ
+決済指示・取引
+情報・レポート
+手数料・giftee収益
+精算・返戻
+Confirmed
+Proposed
+To Be Validated
+YGG契約のみConfirmed。他は提案・検証段階
+Confirmed：YGGとの契約（社内確認済み）。Proposed：Soft Space／Fasspayを用いた構成（検討中）。To Be Validated：PayNet経由の決済認証・利用条件の判定、取消・返戻、精算の経路。正式な仕様書・契約資料が確認でき次第、ステータスを更新する。
+
+Chapter 05  |  Product, Technology & Operating Model
+5層の構成で整理し、既存資産で足りる部分と追加開発が必要な部分を分けて確認する
+出典・注記：giftee事業構想に基づく仮説。既存National QR基盤で対応できる機能の範囲は、Fit-Gapで確認が必要（Appendix E）。
+39
+今後確認が必要
+事業計画上の仮説
+Layer 1
+Business Applications：企業・NGO・政府向け管理画面、受益者アプリ
+Layer 2
+Social Impact Platform：原資管理、支援クレジット、Rule Engine
+Layer 3
+National QR Platform：QR決済、加盟店・業種の制御
+Layer 4
+Payment Infrastructure：資金保全、決済、精算
+Layer 5
+Merchant Network：全国の加盟店
+追加開発の対象機能（仮説）
+顧客管理
+寄付者管理
+受益者管理
+支援プログラム管理
+原資管理
+Fund Ledger
+支援クレジット管理
+Rule Engine
+取消・返戻
+決済レポーティング
+Finance Reconciliation
+Impact Dashboard
+API
+White-label
+権限管理・監査ログ
+giftee既存基盤
+QR基盤で対応可*
+追加開発
+*要Fit-Gap確認
+色分けは仮説。確定できない項目はFit-Gap確認が必要。Layer 1 Business Applications／Layer 2 Social Impact Platform／Layer 3 National QR Platform／Layer 4 Payment Infrastructure／Layer 5 Merchant Network。
+
+Chapter 05  |  Product, Technology & Operating Model
+Social Impact Dashboard：資金の利用実績を、企業・NGO・政府が確認できる
+出典・注記：すべて架空のデモデータ。取引データが直接示すのは資金の利用実績であり、貧困削減や生活改善などの社会的成果は別途の測定が必要。
+40
+事業計画上の仮説
+RM500,000
+Total Funding
+RM420,000
+Total Utilized
+RM80,000
+Remaining Funds
+2,500人
+Beneficiaries
+84%
+Utilization Rate
+RM168
+一人当たり利用額
+月次利用額（RM千）
+45K
+Jan
+68K
+Feb
+72K
+Mar
+65K
+Apr
+80K
+May
+90K
+Jun
+利用カテゴリー別
+Groceries 62%
+Food 23%
+Daily Essentials 10%
+Others 5%
+他の表示項目：地域別利用・取消／返戻・取引精算状況（本デモではデータ未設定）
+社会的成果（生活改善等）は別途の測定が必要
+デモ値：Total Funding RM500,000／Utilized RM420,000／Remaining RM80,000／Beneficiaries 2,500／Utilization 84%／RM168 per beneficiary。月次：Jan45 Feb68 Mar72 Apr65 May80 Jun90（合計420）。構成：Groceries62%・Food23%・Daily Essentials10%・Others5%。地域別・取消返戻・精算状況はデモ値未設定。
+
+Chapter 06  |  Commercial Strategy & Financial Model
+収益は5つの構造で組み立て、手数料は資金提供者が支援原資とは別に負担する
+出典・注記：giftee事業計画（仮説）。手数料率は顧客との合意値ではない。既存Reward事業の最低手数料方針と、新規Social Impact事業の採算基準は区別して検討する。
+41
+今後確認が必要
+事業計画上の仮説
+1
+Initial Setup Fee
+初期導入費
+2
+Recurring Platform Fee
+年間・月額のプラットフォーム利用料
+3
+Transaction Fee
+利用額に連動する取引手数料
+4
+Campaign Management Fee
+キャンペーン運営費
+5
+Value Added Services
+レポート、API、White-label等
+事業
+手数料仮説
+Corporate CSR
+4%
+NGO & Foundation
+3%
+Government
+3%
+Individual Giving
+3%
+Loyalty Points
+3%
+Merchant Sponsored
+4%
+Disaster Relief
+3%
+未利用の支援原資は、gifteeの退蔵益として自動計上しない。契約に基づき返還・繰越・再配分する。
+原則として手数料は資金提供者・契約先が支援原資とは別に負担する。未利用支援原資はgifteeの退蔵益として自動計上しない。既存Reward事業の最低手数料方針と新規事業の採算基準は区別。
+
+Chapter 06  |  Commercial Strategy & Financial Model
+1案件の収益構造：Corporate CSR（原資RM1M）は、初年度収益RM54K・限界利益RM50K
+出典・注記：giftee事業計画（仮説）。変動原価率0.5%、追加オペレーション費、税務等は未確認で、採算仮説として扱う。
+42
+今後確認が必要
+事業計画上の仮説
++32,000
+取引手数料
++12,000
+年間利用料
++10,000
+初期導入費
+54,000
+初年度収益
+−4,000
+変動原価
+50,000
+限界利益
+単位：RM
+前提（RM）
+支援原資 1,000,000
+利用率80%：実利用GMV 800,000
+手数料率4%
+年間固定利用料 12,000
+初期導入費 10,000
+変動原価率 0.5%
+未利用原資RM200,000は、契約に基づき返還・繰越・再配分する。固定運営費の控除前の数字。
+前提：支援原資RM1,000,000／利用率80%／実利用額RM800,000／手数料率4%／年間固定利用料RM12,000／初期導入費RM10,000／変動原価率0.5%。計算：800,000×4%=32,000、変動原価800,000×0.5%=4,000、54,000−4,000=50,000。未利用原資RM200,000は契約に基づき返還・繰越・再配分。
+
+Chapter 06  |  Commercial Strategy & Financial Model
+FY30のGMVは、Baseで RM60M。事業別ではCSRと政府案件が最大の柱
+出典・注記：giftee事業計画（仮説）。災害支援は各原資提供者の事業に含め、二重計上しない。シナリオ値は目標ではなく、検証前の仮説。
+43
+事業計画上の仮説
+3つの成長シナリオ（GMV、RM百万）
+0
+25
+50
+75
+100
+FY27
+FY28
+FY29
+FY30
+30
+Conservative
+60
+Base
+90
+Upside
+Base：事業別GMV（RM百万）
+3
+FY27
+12
+FY28
+10
+6
+7
+30
+FY29
+18
+12
+18
+7
+60
+FY30
+Corporate CSR
+NGO & Foundation
+Government
+Loyalty Points
+Merchant Sponsored
+Individual Giving
+GMV（RM百万）Conservative 1/5/15/30、Base 3/12/30/60、Upside 5/20/50/90。Base事業別（FY27/28/29/30）CSR 1.5/5/10/18、NGO 0.7/2.5/6/12、Government 0/1/7/18、Loyalty 0.5/2/4/7、Merchant 0.2/1/2/3、Individual 0.1/0.5/1/2。合計3/12/30/60。
+
+Chapter 06  |  Commercial Strategy & Financial Model
+簡易モデルでは、FY28に事業利益が黒字化し、FY30は概算RM1.4M
+出典・注記：giftee事業計画（仮説）。平均手数料率3.5%、変動原価率0.5%の簡易モデル。HQ開発費、初期開発投資、共通費配賦、減価償却、税務は未反映で、確定EBITDAではない。
+44
+今後確認が必要
+事業計画上の仮説
+RM千
+FY27
+FY28
+FY29
+FY30
+GMV
+3,000
+12,000
+30,000
+60,000
+取引手数料（3.5%）
+105
+420
+1,050
+2,100
+固定・導入収益
+60
+200
+400
+700
+Total Revenue
+165
+620
+1,450
+2,800
+変動原価（0.5%）
+15
+60
+150
+300
+限界利益
+150
+560
+1,300
+2,500
+固定運営費
+350
+550
+800
+1,100
+概算事業利益
+−200
+10
+500
+1,400
+Total Revenue（RM千）
+165
+FY27
+620
+FY28
+1,450
+FY29
+2,800
+FY30
+概算事業利益（RM千）
+FY27
+−200
+FY28
+10
+FY29
+500
+FY30
+1,400
+HQ開発費・初期開発投資・共通費配賦・減価償却・税務は未反映で、確定EBITDAではない。FY30のgiftee Malaysia全体EBITDA目標（RM15M）とは基準が異なり、参考情報として扱う。
+単位RM千。GMV 3,000/12,000/30,000/60,000、取引手数料105/420/1,050/2,100（3.5%）、固定・導入収益60/200/400/700、売上165/620/1,450/2,800、変動原価15/60/150/300（0.5%）、限界利益150/560/1,300/2,500、固定運営費350/550/800/1,100、概算事業利益−200/10/500/1,400。注：事業別手数料仮説（4%/3%）をGMV構成で加重すると平均はFY27 3.57%、FY28 3.50%、FY29 3.40%、FY30 3.35%。FY30は3.5%固定より取引手数料が約RM0.09M少ない。FY30のgiftee Malaysia全体EBITDA目標RM15Mとは基準が異なり、参考として並べるのみ。
+
+Chapter 06  |  Commercial Strategy & Financial Model
+感応度：FY30のGMV・手数料率が動くと、概算事業利益は約−RM0.1MからRM4.1Mまで変わる
+出典・注記：giftee事業計画（仮説）に基づく静的な感応度。固定収益RM700K・固定運営費RM1.1M・変動原価率0.5%を一定とする。追加開発費を含む損益分岐は別途の検証が必要。
+45
+今後確認が必要
+事業計画上の仮説
+概算事業利益（RM千）
+手数料率＼GMV
+RM20M
+RM40M
+RM60M
+RM80M
+RM100M
+2%
+−100
+200
+500
+800
+1,100
+3%
+100
+600
+1,100
+1,600
+2,100
+3.5%
+200
+800
+1,400
+2,000
+2,600
+4%
+300
+1,000
+1,700
+2,400
+3,100
+5%
+500
+1,400
+2,300
+3,200
+4,100
+赤字
+RM0〜500K
+RM0.5〜1.5M
+RM1.5M超
+手数料率
+損益分岐GMV
+2%
+RM26.7M
+3%
+RM16.0M
+3.5%
+RM13.3M
+4%
+RM11.4M
+5%
+RM8.9M
+損益分岐GMV
+式：概算事業利益＝GMV×（手数料率−0.5%）＋700−1,100（RM千）。損益分岐GMV＝400÷（手数料率−0.5%）。静的な分析で、追加開発費を含めた損益分岐は別途検証する。
+概算事業利益＝GMV×（手数料率−変動原価率）＋固定収益−固定運営費。損益分岐GMV＝（固定運営費−固定収益）÷（手数料率−変動原価率）＝400÷（手数料率−0.5%）（RM千）。
+
+Chapter 07  |  Go-to-Market, Execution & Management Decision
+優先順位：Corporate CSRとNGO連携から入り、ポイント寄付・協賛、政府・個人へ広げる
+出典・注記：giftee経営仮説に基づく定性評価。◎有利／○中程度／△不利（開発難易度・リードタイム・規制はやさしいほど◎）。定量スコアではなく、検証前の仮説。
+46
+事業計画上の仮説
+モデル
+市場
+既存顧客
+親和性
+競合
+収益性
+開発
+リード
+規制運営
+Phase
+Corporate CSR
+◎
+◎
+◎
+○
+◎
+○
+○
+○
+1
+NGO
+○
+○
+○
+○
+○
+○
+○
+○
+1／3
+Loyalty Points
+○
+◎
+◎
+○
+○
+◎
+○
+○
+2
+Merchant Sponsored
+○
+○
+○
+○
+○
+△
+○
+○
+2
+Government
+◎
+△
+△
+△
+○
+△
+△
+△
+3
+Individual Giving
+○
+△
+△
+△
+△
+○
+○
+△
+4
+Disaster Relief
+○
+△
+○
+○
+△
+○
+○
+△
+横断
+Phase 1　Corporate CSR／NGO連携
+Phase 2　Loyalty Points／Merchant Sponsored
+Phase 3　NGO Platform／Government
+Phase 4　Individual Giving
+Phase1：Corporate CSR、NGO Partnership／Phase2：Loyalty Points Donation、Merchant Sponsored Giving／Phase3：NGO Platform、Government／Phase4：Individual Giving。Disaster Reliefは各Phaseで提供可能な横断型プログラム。
+
+Chapter 07  |  Go-to-Market, Execution & Management Decision
+営業は既存法人顧客と財団から入る。候補は「契約済み」ではなく、アプローチ先の候補
+出典・注記：giftee事業計画（仮説）。記載企業は営業候補で、契約・導入意向を示すものではない。既存取引・営業実績は社内情報で別途確認する。
+47
+今後確認が必要
+事業計画上の仮説
+セグメント
+候補（未契約）
+アプローチ先・予算部門
+初期ユースケース
+既存法人顧客
+既存giftee Reward顧客
+CSR・ESG、財団、マーケティング
+従業員Reward寄付、CSR
+銀行・金融財団
+Maybank、CIMB、RHB、Hong Leong各財団
+財団・CSR部門
+食料・教育支援
+企業財団
+Yayasan PETRONAS、TM、Sime Darby、Hasanah
+財団事務局
+地域生活・教育支援
+NGO
+MERCY Malaysia、Islamic Relief、Food Aid Foundation、The Lost Food Project
+プログラム・運営部門
+毎月の食料支援
+通信会社
+CelcomDigi、Maxis、U Mobile
+CSR、ロイヤルティ部門
+ポイント寄付
+小売・FMCG
+Lotus's、AEON、Mydin、99 Speedmart、Nestlé、F&N、Dutch Lady、Unilever
+マーケティング、CSR
+協賛キャンペーン
+公共・教育
+Selangor州政府、地方自治体、大学、教育財団
+担当部局・調達部門
+生活・教育補助
+候補企業を契約済み企業として扱わない。既存取引先、営業実績、導入意向は確認できる社内情報のみを用いる。
+
+Chapter 07  |  Go-to-Market, Execution & Management Decision
+自社で作る領域とパートナーに任せる領域を分け、流通機能は他社にも提供できる構造にする
+出典・注記：giftee事業構想（仮説）。境界は経営の承認事項（Decision 04）。
+48
+事業計画上の仮説
+Build（自社）
+法人営業
+支援プログラム管理
+支援クレジット発行
+Rule Engine
+顧客管理画面
+取引・精算レポーティング
+Loyalty連携
+API
+Partner（提携）
+受益者選定
+寄付金受領
+資金保全
+ライセンスに基づく決済
+加盟店精算
+社会的成果の測定
+個人寄付募集チャネル
+Build / Partner
+National QR用途制御
+本人確認
+不正防止
+White-label
+GoBarakahに依存しない自社事業を前提に、他の寄付募集プラットフォームへ流通機能を提供する構造も検討する。
+GoBarakahに依存しない自社事業の構築を前提としつつ、他の寄付募集プラットフォームに流通機能を提供できる構造も検討する。
+
+Chapter 07  |  Go-to-Market, Execution & Management Decision
+最初のPoCは、Corporate CSRとNGOの共同支援プログラム（RM100K・500人・3か月）
+出典・注記：giftee事業計画（仮説）。KPIは検証用の目標仮説。実施時期は、National QRの実装・商用化状況に応じて判断する。
+49
+今後確認が必要
+事業計画上の仮説
+PoC概要
+支援原資 RM100,000
+対象者 500人
+一人当たり RM200
+期間 3か月
+用途 食料・生活用品
+利用先 承認QR加盟店
+検証項目
+National QR決済可否・加盟店制御
+受益者体験・利用率
+決済成功率・精算照合
+不正利用・CS問い合わせ
+運営コスト
+手数料受容性・継続契約意向
+KPI仮説
+KPI
+目標
+配布成功率
+99%以上
+金額利用率
+80%以上
+決済成功率
+98%以上
+精算照合率
+100%
+重大不正・精算事故
+0件
+実施時期は、National QRの実装・商用化状況に応じて判断
+PoC：支援原資RM100,000、対象者500人、一人当たりRM200（500×200=100,000）、期間3か月、用途は食料・生活用品、利用先は承認されたQR加盟店。
+
+Chapter 07  |  Go-to-Market, Execution & Management Decision
+FY27ロードマップ：Q1で検証、Q2でPoC、Q3で商用化、Q4で拡張
+出典・注記：giftee事業計画（仮説）。National QRの商用化時期、技術・規制上の依存関係により前後する。
+50
+今後確認が必要
+事業計画上の仮説
+Q1　Business Validation
+Q2　MVP & PoC
+Q3　Commercial Launch
+Q4　Expansion
+市場・顧客検証
+企業CSR10社・NGO5団体・ポイント事業者5社ヒアリング
+技術・法務
+National QR技術検証法務・資金管理確認
+加盟店制御・支援クレジット管理Finance Reconciliation
+PoC・商品化
+PoC候補獲得
+Corporate CSR PoCNGO連携・レポーティング
+CSR商品化標準料金・契約・運営フロー
+拡張
+NGO PlatformLoyalty Points Donation
+Merchant SponsoredPublic Assistance・Disaster ReliefWhite-labelIndividual Giving事業性検証
+Q1：企業CSRヒアリング10社、NGO・財団5団体、ポイント事業者5社、National QR技術検証、法務・資金管理確認、PoC候補獲得／Q2：Corporate CSR PoC、NGO連携、加盟店制御、支援クレジット管理、レポーティング、Finance Reconciliation／Q3：Corporate CSR商品化、NGO Platform、Loyalty Points Donation、標準料金・契約・運営フロー／Q4：Merchant Sponsored、Public Assistance、Disaster Relief、White-label、Individual Giving事業性検証。
+
+Chapter 07  |  Go-to-Market, Execution & Management Decision
+運営体制は5つの機能で構成し、専任組織への投資はPoCの結果で判断する
+出典・注記：giftee事業計画（仮説）。具体的な人員数・人件費は未確定で、必要な役割と業務を整理したもの。
+51
+今後確認が必要
+事業計画上の仮説
+Business Development
+法人・NGO・財団営業
+パートナー開拓
+プログラム設計
+Product / Engineering
+National QR連携
+支援金管理
+Rule Engine
+Dashboard
+Operations / CS
+対象者登録支援
+利用問い合わせ
+加盟店対応
+取消・返戻
+Finance
+支援原資管理
+入金・精算照合
+手数料請求
+未利用原資の処理
+会計レポーティング
+Legal / Compliance
+契約
+規制
+個人情報
+不正防止
+監査
+初期は既存National QR事業の機能を活用し、専任組織への投資はPoCの結果に基づいて判断する。
+初期は既存National QR事業の機能を活用し、専任組織への投資はPoC結果に基づき判断する。
+
+Chapter 07  |  Go-to-Market, Execution & Management Decision
+主要リスクは16項目。特にNational QRの制御可否と規制の確認を、Q1の最優先とする
+出典・注記：giftee事業計画（仮説）に基づくリスク評価。規制はBNM・SC・LHDN等の一次情報で確認する。法的評価が未確定の項目は専門家確認が必要。対策・確認時期は付録G。
+52
+今後確認が必要
+事業計画上の仮説
+発生可能性（低→高）
+影響度（高↑）
+1
+2
+3
+6
+7
+10
+4
+8
+9
+12
+15
+16
+5
+11
+13
+14
+1
+National QR加盟店制御の実現可能性
+2
+資金保管・決済規制
+3
+寄付募集・Social Exchange規制
+4
+税控除・寄付領収書
+5
+未利用原資の処理
+6
+資金提供者の手数料受容性
+7
+不正決済・換金・加盟店共謀
+8
+支援対象者の本人確認
+9
+重複受給
+10
+個人情報保護
+11
+受益者のスマートフォン利用
+12
+決済・通信障害
+13
+公共調達
+14
+既存競合
+15
+開発コスト
+16
+運営コスト
+リスク評価は仮説。影響度・発生可能性は3段階（3=高）。各リスクの対策・確認責任者（役割）・確認時期・事業化の判断条件は付録Gに記載。
+
+Chapter 07  |  Go-to-Market, Execution & Management Decision
+経営として決定いただきたい5つの事項と、事業化のGo／No-Go条件
+出典・注記：giftee事業計画（仮説）。Go／No-Go条件は検証開始時点の案で、PoC結果と専門家確認を踏まえて更新する。
+53
+事業計画上の仮説
+Decision 01 事業領域
+Social Impact Platformとして事業化検証を進めるか
+Decision 02 初期重点顧客
+Corporate CSR、NGO、Loyalty Pointsを初期重点とするか
+Decision 03 National QR開発
+用途制御・受益者管理・レポーティングを追加開発の対象とするか
+Decision 04 Build vs Partner
+自社機能とパートナー機能の境界を承認するか
+Decision 05 投資
+PoCと事業性検証に必要な開発・営業・運営リソースを投入するか
+Next Actions
+市場・顧客ヒアリング／競合の詳細調査
+National QR Fit-Gap分析
+決済・資金管理スキームの確認
+PoC候補の獲得
+Unit Economics再算定・開発投資の見積もり
+Go／No-Go条件（案）
+Go：National QRで加盟店・業種の制御が可能
+Go：適法な資金保全スキームを確認
+Go：PoCのKPI達成、継続契約意向あり
+No-Go・見直し：規制上不可、重大な不正・精算事故、手数料受容性の不足、開発投資が計画を超過
+Next Actions：市場・顧客ヒアリング、GoBarakah及び競合の詳細調査、National QR Fit-Gap分析、決済・資金管理スキーム確認、初期PoC候補の獲得、Unit Economicsの再算定、開発投資額の見積もり。
+
+社会支援原資が、必要とする人の実際の生活につながる仕組みをつくる。
+Corporate / NGOGovernment / Donor
+giftee Social ImpactPlatform
+National QR
+People &Communities
+One Infrastructure. Multiple Funding Sources. Real Social Impact.
+
+Appendix
+Appendix A-1｜ユースケース一覧：Model 01〜04
+出典・注記：giftee事業構想（仮説）。利用制御・優先度は検証前の整理。Zakatは対象外。
+55
+事業計画上の仮説
+モデル
+ユースケース（全件）
+支援対象者
+原資提供者・契約先
+利用制御
+手数料負担・収益
+優先度・難易度
+01 Corporate CSR
+食料購入、学用品、医療、地域生活、高齢者、障がい者、祭事・季節、従業員マッチング寄付、ESGキャンペーン
+低所得世帯、学生、高齢者、障がい者
+CSR予算／企業
+加盟店・業種単位（要検証）
+企業が負担。利用手数料・導入費
+Phase1／中
+02 NGO & Foundation
+毎月の食料、貧困世帯、孤児・児童、難民・避難民、ひとり親、住居困窮、医療、奨学金・教育、Sadaqah配布、用途指定型助成金
+NGOが選定する受益者
+寄付・助成金／NGO・財団
+用途指定（要検証）
+NGO・財団が負担。SaaS・取引手数料
+Phase1連携・3／中〜高
+03 Government
+食料・生活必需品、教育補助、母子、高齢者、障がい者、交通費、若年・就労、地域限定、公営住宅居住者、地域店舗活性化
+低所得・母子・高齢者・若年層等
+公的支援予算／政府・自治体
+対象者・予算・条件を契約で設定
+政府が負担。導入・保守・取引料
+Phase3／高（調達）
+04 Individual Giving
+単発、毎月、Sadaqah、Ramadan Giving、家族、学生、食事、誕生日、記念・追悼、ギフト、クラウドファンディング
+NGOが選定する受益者
+個人寄付／個人・NGO・既存PF
+受領主体・NGO経由
+寄付者サービス料、スポンサー、NGO利用料
+Phase4／中〜高
+
+Appendix
+Appendix A-2｜ユースケース一覧：Model 05〜07
+出典・注記：giftee事業構想（仮説）。災害支援は各原資の事業に含め、二重計上しない。
+56
+事業計画上の仮説
+モデル
+ユースケース（全件）
+支援対象者
+原資提供者・契約先
+利用制御
+手数料負担・収益
+優先度・難易度
+05 Loyalty Points
+銀行ポイント、カードポイント、通信会社ポイント、航空マイル、小売ポイント、失効前ポイントの任意寄付、キャッシュバック寄付、従業員Reward寄付、マッチング寄付
+NGO・支援プログラムの受益者
+ポイント交換原資／ポイント事業者
+支援クレジット
+ポイント事業者が負担。発行・API手数料（RM100に対しRM3は仮説）
+Phase2／低〜中
+06 Merchant Sponsored
+Sponsored Meals、Grocery Subsidy、Nutrition、Baby Care、Hygiene、School Supply、Purchase-linked Giving、Matching、Community Merchant
+選定された受益者
+販促・協賛予算／小売・FMCG
+加盟店単位。商品単位はPOS・SKU連携が必要
+スポンサーが負担。キャンペーン費・取引手数料
+Phase2／中〜高
+07 Disaster Relief
+洪水被災者、緊急食料、一時住居、衣料品、緊急医療、生活再建、地域緊急支援基金
+被災者（事前登録）
+緊急支援原資／政府・企業・NGO・個人
+地域限定・利用期限
+資金提供者が負担。待機・稼働・取引料
+横断／中（通信・店舗停止時は利用不可）
+
+Appendix
+Appendix B｜競合詳細調査（主要競合）
+出典・注記：出典はAppendix F。確認日：2026年12月7日。*印は未再確認。「未確認」は存在しないことを意味しない。
+57
+今後確認が必要
+公開情報で確認済み
+競合
+運営・概要
+収益モデル・料金
+ネットワーク・導入事例
+規制・確認状況
+GoBarakah
+Gobarakah Tech。2023年11月開始。企業CSR・財団・NPO向けeVoucher
+発行手数料2%*（社内ヒアリング・未確認）。GMV・売上は非公表
+PayNet（Sabah洪水支援、2025年12月30日）、HLISBとのMOU（2025年3月）、Grab・MYDIN・AEON等を取引先として紹介
+Vendor規模・専用QR・未利用資金の扱いは未確認
+MyKasih／SARA
+Yayasan MyKasihがSARAを実施。MyKad認証、対象商品のみ購入可
+公的支援の運営。料率は非公表・未確認
+参加店舗10,447（2026年1月26日、Bernama）。SARA RM100一時金はRM2.2B・22百万人超（2026年2月9日配布開始）
+政府スキーム。giftee参入余地は商品単位の制御が不要な領域
+Impakrintas
+LC Wakaful Digital（Gobarakah Tech完全子会社）が運営するSocial Exchange
+NPOに掲載手数料8%（成功した募集ごと）。寄付者は無料、資金は保管しない
+2026年2月19日稼働。初期は承認NPOへの直接現金寄付
+SCが2026年2月12日に初の運営者として登録（CMSA s76A）
+その他
+GlobalSadaqah、Kitafund、GivingHub、Sedunia、sumbangan.com
+7.5%*、5%＋決済3%、6.5%（決済込み）、3%＋決済2%、5%*
+寄付募集が中心。配布・用途制御は未確認
+料率は事前調査値で再確認が必要（*）
+
+Appendix
+Appendix C｜Market Sizing Assumptions
+出典・注記：giftee事業計画（仮説）。公開実績値は第2章の各スライドの出典を参照。Zakat・Waqfは対象外。
+58
+今後確認が必要
+事業計画上の仮説
+項目
+数値（RM百万）
+区分・推計方法
+未確認事項
+大手企業CSR（QR化可能分）
+39.5／69.1／98.7
+仮説。原資母数 約RM197.5M×QR化可能割合20%／35%／50%
+母数の一次情報での再確認
+NGO・財団の独立原資
+17.3／28.8／46.0
+仮説（シナリオ設定）
+財団規模は事前調査値・要再確認
+新規公共支援
+30.0／60.0／100.0
+仮説（シナリオ設定）
+政府の意向・調達方式
+個人寄付チャネル
+10.0／20.0／35.0
+仮説（シナリオ設定）
+連携先の獲得見込み
+ポイント寄付／加盟店協賛
+各0.5／4.0／18.0
+仮説（シナリオ設定）
+事業者の意向
+SAM合計（C／B／U）
+97.8／185.9／315.7
+上記の合計。重複は原資ごとに分け、二重計上を避ける
+重複控除額は未算定
+FY30 SOM／SAM
+約31%／32%／29%
+GMV 30／60／90 ÷ SAM合計
+獲得率の妥当性
+
+Appendix
+Appendix D｜Financial Assumptions
+出典・注記：giftee事業計画（仮説）。確定EBITDAではない。
+59
+今後確認が必要
+事業計画上の仮説
+項目
+定義・仮説値
+状態
+GMV
+支援クレジットの実利用額（決済額）。発行額とは区別
+定義案
+発行額と実利用額
+実利用率80%（Corporate CSR例）。未利用は返還・繰越・再配分
+仮説
+手数料対象額・手数料率
+実利用額に対し、事業別3〜4%。簡易モデルは平均3.5%
+仮説
+固定収益（RM千）
+FY27〜30：60／200／400／700
+仮説
+変動原価率
+0.5%（追加オペレーション費・税務は未確認）
+仮説
+固定運営費（RM千）
+FY27〜30：350／550／800／1,100。人件費・システム費・CS・Opsの内訳は未確定
+仮説
+開発投資・共通費配賦・減価償却・運転資金
+簡易モデルには未反映
+要確認
+損益分岐GMV
+固定運営費−固定収益＝RM400K（FY30）。手数料率3.5%でRM13.3M
+計算値
+
+Appendix
+Appendix E｜National QR Fit-Gap（確認が必要な項目）
+出典・注記：giftee社内資料に基づく整理（仮説）。正式な仕様・契約資料の確認後に更新する。
+60
+今後確認が必要
+giftee社内で確認済み
+区分
+機能・項目
+確認事項
+確認先（役割）
+giftee既存基盤の活用見込み
+API、ポイント交換連携、権限管理・監査ログ
+National QR事業との接続方法
+Product責任者
+National QR基盤で対応の可能性
+QR決済処理、取消・返戻、決済レポーティング、Finance Reconciliation、加盟店ネットワーク
+対応範囲・仕様書・契約の確認
+PayNet窓口・決済パートナー
+追加開発が必要（仮説）
+顧客管理、寄付者管理、受益者管理、支援プログラム管理、原資管理・Fund Ledger、支援クレジット管理、Rule Engine、Impact Dashboard、White-label
+開発範囲・工数・費用の見積もり
+Product・Engineering
+未確認
+MCC等による加盟店・業種の制御、商品単位の制御（POS・SKU）、資金保全スキーム（YGG・Soft Space/Fasspay）、本人確認、不正検知、精算サイクル
+技術検証と契約・規制の確認
+Product・Legal・Finance
+
+Appendix
+Appendix F｜Research Sources（URL取得済み 1/2）
+出典・注記：取得日（確認日）：2026年12月7日。URLはhttps://を省略。
+61
+公開情報で確認済み
+資料・発行主体
+公開日
+URL
+PayNet「Digital Aid Initiative for Flood-Affected Sabah」
+2025-12-30
+paynet.my/about-us/media-centre/press-release/paynet-launches-digital-aid-initiative-for-flood-affected-sabah.html
+SC「SC Names Malaysia’s First Social Exchange Platform Operator」
+2026-02-12
+sc.com.my/resources/media/media-release/sc-names-malaysias-first-social-exchange-platform-operator
+SC「Malaysia’s First Social Exchange Strengthens Access…」
+2026-05-25
+sc.com.my/resources/media/media-release/malaysias-first-social-exchange-strengthens-access-to-social-impact-financing
+SC Social Exchange Milestones and Developments
+随時更新
+sc.com.my/development/social-exchange/milestones-and-developments
+NST「SC greenlights LC Wakaful…」
+2026-02-12
+nst.com.my/amp/business/corporate/2026/02/1376676/sc-greenlights-lc-wakaful-first-social-exchange-operator
+TechNode「LC Wakaful Digital launches…」
+2026-02-19
+technode.global/2026/02/19/lc-wakaful-digital-launches-malaysias-first-registered-social-exchange-platform/
+
+Appendix
+Appendix F｜Research Sources（URL取得済み 2/2）
+出典・注記：取得日（確認日）：2026年12月7日。URLはhttps://を省略。
+62
+公開情報で確認済み
+資料・発行主体
+公開日
+URL
+The Edge（Impakrintas 掲載手数料）
+2026-10-02
+theedgemalaysia.com/node/811016
+The Edge（Impakrintas 初期フェーズ）
+2026-07-23
+theedgemalaysia.com/node/808115
+Tenity「Tenity Invests in GoBarakah」
+2025-04-11
+tenity.com/case-studies/revolutionizing-charitable-giving-tenity-invests-in-gobarakah-to-elevate-charitable-initiatives-globally-through-innovative-fintech
+Bernama「SARA business partner shops as of Jan 26」
+2026-01-28
+bernama.com/lite/news.php?id=2517675
+Bernama「SARA Redemption Process Running Smoothly」
+2026-02-12
+bernama.com/en/news.php?id=2523256
+MOF「8,700 SARA Partner Stores As Of Nov 3」
+2025-11-05
+mof.gov.my/portal/en/news/press-citations/mof-8-700-sara-partner-stores-as-of-nov-3-up-from-700-in-2024
+URL・公開日の最終確認が必要な出典：Rajah & Tann、HLB、Vulcan Post、TheCrowdSpace、DOSM、BNM、LHDN、Selangor州、Wiki Impact、CAF、各社公式サイト、giftee社内資料
+
+Appendix
+Appendix G｜リスク一覧と対策（1/2）
+出典・注記：giftee事業計画（仮説）。規制・税務はBNM・SC・LHDN等の一次情報と専門家で確認する。
+63
+今後確認が必要
+事業計画上の仮説
+No
+リスク
+影響
+可能性
+対策
+確認責任者（役割）
+確認時期
+事業化の判断条件
+1
+National QR加盟店制御の実現可能性
+高
+中
+Fit-Gapと実機検証
+Product責任者・PayNet窓口
+FY27 Q1
+MCC・加盟店単位の制御が技術的に可能
+2
+資金保管・決済規制
+高
+中
+ライセンス事業者による資金保全
+Legal・決済パートナー
+Q1
+専門家が適法性を確認
+3
+寄付募集・Social Exchange規制
+高
+中
+募集主体にならず既存PF・NGOと連携
+Legal
+Q1
+SC等の一次情報と専門家で確認
+4
+税控除・寄付領収書
+中
+中
+発行主体をNGO・財団に限定
+Legal・Finance
+Q1
+LHDN等の一次情報で整理
+5
+未利用原資の処理
+中
+高
+契約で返還・繰越・再配分を規定
+Finance・Legal
+Q2
+標準契約に反映
+6
+資金提供者の手数料受容性
+高
+中
+ヒアリングとPoCで検証
+BizDev
+Q1〜Q2
+目標料率での継続契約意向
+7
+不正決済・換金・加盟店共謀
+高
+中
+加盟店・業種制御、異常検知、監査ログ
+Ops・Product
+Q2
+PoCで重大不正0件
+8
+支援対象者の本人確認
+中
+中
+NGOの選定と本人確認手段を併用
+Product・パートナー
+Q2
+方式を確定
+
+Appendix
+Appendix G｜リスク一覧と対策（2/2）
+出典・注記：giftee事業計画（仮説）。規制・税務はBNM・SC・LHDN等の一次情報と専門家で確認する。
+64
+今後確認が必要
+事業計画上の仮説
+No
+リスク
+影響
+可能性
+対策
+確認責任者（役割）
+確認時期
+事業化の判断条件
+9
+重複受給
+中
+中
+受益者ID管理とNGO間の照合
+Product・NGO
+Q2
+防止の運用を確定
+10
+個人情報保護
+高
+中
+取得の最小化、権限管理
+Legal・Engineering
+Q1〜Q2
+関連法令の観点で確認
+11
+受益者のスマートフォン利用
+中
+高
+代替手段の検討
+Ops・NGO
+Q2
+PoCで金額利用率80%以上
+12
+決済・通信障害
+中
+中
+障害時の運用手順と代替手段
+Engineering・Ops
+Q2
+重大障害時の手順を整備
+13
+公共調達
+中
+高
+入札要件と既存事業者を調査
+BizDev・Legal
+Q3
+参入可能な調達方式を確認
+14
+既存競合
+中
+高
+流通インフラで差別化、協業も検討
+BizDev
+継続
+検証で優位性を確認
+15
+開発コスト
+中
+中
+Fit-Gapで範囲を確定
+Product・Finance
+Q1
+投資額が計画の範囲内
+16
+運営コスト
+中
+中
+PoCで工数・CS実績を計測
+Ops・Finance
+Q2
+手数料で賄える

@@ -8,6 +8,11 @@ Cursor / Claude Code 共通の指示。要件の正本は `docs/PRD.md`（Master
 2. `.cursor/rules/`（常に優先して従う）
 3. `reference/`（NQR プロトタイプ HTML・Business Strategy。**上書き禁止**）
 
+## 成果物
+- 成果物は **Next.js アプリとして公開 URL（Vercel）で動くもの**。単体の HTML ファイルは成果物にしない。
+- `reference/national-qr-prototype.html` は参照元。iframe 埋め込みや HTML の流用はせず、React で再実装する（`.cursor/rules/50-wallet-prototype.mdc`）。
+- 各 Phase の終わりに、プレビュー or 本番 URL で動作確認できる状態にする。
+
 ## 進め方
 - PRD §42 の Phase 順に進める。画面数より End-to-End フローの動作を優先する。
 - 各 Phase は「動く」状態で終える。設計書だけで終わらない。

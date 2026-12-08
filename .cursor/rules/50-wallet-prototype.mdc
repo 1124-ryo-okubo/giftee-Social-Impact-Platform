@@ -1,0 +1,24 @@
+---
+description: 受益者 Wallet は reference/national-qr-prototype.html を React で再実装する（PRD §21, §22）
+globs: ["app/beneficiary/**", "components/wallet/**", "components/payment/**"]
+---
+## 方針
+- reference/national-qr-prototype.html は「見た目・画面遷移・文言・ロジックの参照元」。iframe 埋め込み、HTML の貼り付け、ファイルのコピー配置はしない。React コンポーネントとして再実装し、組織ダッシュボードと同じデータ層に接続する。
+- 元HTMLは編集しない。
+
+## プロトタイプから引き継ぐもの
+- 画面フロー: msg → welcome → login → otp → gift(pending) → register → pin → decide → claimed → home / wallet / detail / scan → amount → pinpay → success / history / profile。エッジケース: kycfail, neterr, limit, 誤PIN, 残高超過, 加盟店非対応, 誤電話番号, 誤OTP。
+- 画面オーナー表示: giftee web（YGG）と Soft Space SDK の区分ラベル。Presenter で表示/非表示を切替可能にする。
+- デザイン: Primary #E8694A（coral）, Ink #141414, Surface #F7F5F3, Inter, 角丸14px, DuitNow は #E2007A。受益者側は PRD §32 の teal パレットではなく、このプロトタイプのトークンを使う。組織ごとの Brand Studio 設定（PRD §19）で上書きできる構造にする。
+- 挙動: 6桁OTP（デモコード 316426）、6桁PIN（作成→確認）、単一ギフトが RM250 超で eKYC、残高上限 RM4,999、Basic/Verified の2段階、決済は Eligible Spending Balance 基準、失敗時は残高を減らさない。
+- RM250 / RM4,999 / デモOTP / デモPIN は Demo Configuration の変更可能な値とし、本番の法令・Soft Space 仕様として確定済みと表示しない（PRD §21）。
+
+## プロトタイプに無く、追加が必要なもの（PRD §22, §14）
+- 支援枠ごとの用途制限（MCC）・利用期限・原資属性を保持する Restricted Balance。1つの Spendable Balance に合算しない。
+- 複数プログラムの支援クレジット（Product A〜D）、Claim Deadline と Spending Expiry、MCC 不一致・期限切れ・未Claim・停止中プログラム等の決済結果。
+- 組織ブランド（ロゴ・色・カード・Welcome 文言）、日英切替、Presenter の Side-by-side 表示。
+- プロトタイプの単一ギフトテーマ（brown / coral / white）は、PRD §19 のカードデザイン6種へ拡張する。
+
+## 注意
+- 認証情報・PIN を平文で保存しない。実カメラ・実本人確認書類は扱わない（撮影はモック）。
+- プロトタイプは JS の状態変数で動く。React 版では Prisma 経由の共通データ層から読み書きし、画面ごとのハードコードをしない。
