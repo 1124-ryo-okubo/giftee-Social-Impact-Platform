@@ -22,7 +22,7 @@ Cursor / Claude Code 共通の指示。要件の正本は `docs/PRD.md`（Master
 ## ブートストラップ（初回のみ）
 ルート直下に Next.js が未作成の場合、最初に作る。
 `create-next-app` は docs/ 等があると競合するため、一時ディレクトリに生成して統合する。
-スタックは PRD §37（Next.js / TypeScript / Tailwind / shadcn/ui / Lucide / Recharts / React Hook Form / Zod / TanStack Table / next-intl / Prisma + SQLite / Vitest / Playwright）。
+スタックは PRD §37（Next.js / TypeScript / Tailwind / shadcn/ui / Lucide / Recharts / React Hook Form / Zod / TanStack Table / next-intl / Prisma / Vitest / Playwright）。DB は公開 URL で動かすため、ADR 0001 の「要確認（デプロイ用 DB）」に従う（Vercel では SQLite は使えない）。
 ディレクトリ構成は PRD §39 に従い、ルート直下に `app/`, `components/`, `modules/`, `integrations/`, `i18n/`, `prisma/`, `tests/` を置く。
 
 ## コマンド（ブートストラップ後に package.json へ定義）
