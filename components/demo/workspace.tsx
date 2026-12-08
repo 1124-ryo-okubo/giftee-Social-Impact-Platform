@@ -5,7 +5,7 @@ import { BUSINESS_MODELS } from "../../modules/catalog/catalog.ts";
 import { ASSISTANCE_CATEGORIES, BENEFICIARY_GROUPS, ORGANIZATION_TYPES, resolveWorkspace } from "../../modules/catalog/registry.ts";
 import { messages } from "../../i18n/index.ts";
 import { LanguageSwitch } from "./language-switch.tsx";
-import { PaymentSimulator } from "./payment-simulator.tsx";
+import { Dashboard } from "./dashboard.tsx";
 import { recordRecent, useLocale } from "./use-local-state.ts";
 
 export function Workspace({ organizationId, programId }: { organizationId: string; programId: string }) {
@@ -79,12 +79,7 @@ export function Workspace({ organizationId, programId }: { organizationId: strin
         <p className="mt-3 text-xs text-muted">{m.workspace.demoUserNote}</p>
       </section>
 
-      <p className="mt-4 rounded-xl border border-line bg-white px-4 py-3 text-sm">{m.workspace.devNote}</p>
-
-      <div className="mt-8">
-        <h2 className="mb-3 text-lg font-semibold">{m.workspace.walletTitle}</h2>
-        <PaymentSimulator m={m} />
-      </div>
+      <Dashboard def={def} locale={locale} m={m} />
     </div>
   );
 }
