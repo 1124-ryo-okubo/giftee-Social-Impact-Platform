@@ -25,6 +25,13 @@ Cursor / Claude Code 共通の指示。要件の正本は `docs/PRD.md`（Master
 スタックは PRD §37（Next.js / TypeScript / Tailwind / shadcn/ui / Lucide / Recharts / React Hook Form / Zod / TanStack Table / next-intl / Vitest / Playwright）。**DB は使わない**（Prisma/SQLite なし）。データはダミーで、固定シードから生成する TypeScript と、localStorage に保存する共通ストアで持つ。Repository 層経由でのみアクセスする（ADR 0001）。
 ディレクトリ構成は PRD §39 に従い、ルート直下に `app/`, `components/`, `modules/`, `integrations/`, `i18n/`, `tests/` を置く（`prisma/` は作らない）。
 
+## 実装済みの中核ロジック（`modules/`、npm 不要で検証済み）
+- `money`（整数 sen・RM 表示・料率）、`mcc`（MCC マスター・判定・ポリシー階層）、`expiry`（MYT の期限計算）、`credits`（支援枠ごとの残高・Claim・決済・Pending・返戻・失効・追記型台帳・冪等性）、`finance`（原資集計・手数料・ポイント換算）。
+- 画面から使う側は、これらの関数を呼ぶだけにする。残高・判定・手数料を画面側で再実装しない。
+- 制約: 相対 import は `.ts` 拡張子付き、型は `import type`、`enum` と `namespace` は使わない（Node の型除去だけで `node --test` が動くため）。Next.js 側の tsconfig には `allowImportingTsExtensions: true` が必要。
+- テスト: `node --test "modules/**/*.test.ts"`（現在 34件）。Vitest 導入後も、このテストは同じ内容で通ること。
+- 未実装: 65ユースケースのテンプレート、シードデータ、Repository 層（組織ID分離）、National QR Mock Adapter、i18n 辞書、すべての画面。
+
 ## コマンド（ブートストラップ後に package.json へ定義）
 - `npm run dev` / `npm run build` / `npm run lint`
 - `npm run test`（Vitest）/ `npm run e2e`（Playwright）
