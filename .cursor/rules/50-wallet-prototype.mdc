@@ -21,4 +21,4 @@ globs: ["app/beneficiary/**", "components/wallet/**", "components/payment/**"]
 
 ## 注意
 - 認証情報・PIN を平文で保存しない。実カメラ・実本人確認書類は扱わない（撮影はモック）。
-- プロトタイプは JS の状態変数で動く。React 版では Prisma 経由の共通データ層から読み書きし、画面ごとのハードコードをしない。
+- プロトタイプは JS の状態変数で動く。React 版では Repository 層経由の共通ストア（ダミーデータ、ADR 0001）から読み書きし、画面ごとのハードコードをしない。

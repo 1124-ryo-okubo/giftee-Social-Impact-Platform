@@ -20,7 +20,7 @@ reference/               元資料（NQR プロトタイプ HTML、Business Stra
 AGENTS.md / CLAUDE.md    エージェント共通指示
 ```
 
-アプリ本体（app/, components/, modules/, integrations/, i18n/, prisma/, tests/）は PRD §39 の構成で、ブートストラップ時に作成する。
+アプリ本体（app/, components/, modules/, integrations/, i18n/, tests/）は PRD §39 の構成で、ブートストラップ時に作成する。
 
 ## セットアップ
 
@@ -28,4 +28,4 @@ AGENTS.md / CLAUDE.md    エージェント共通指示
 2. 環境変数 `GITHUB_PAT` を設定し（.env.example 参照）、ターミナルから `cursor .` で開く。
 3. Cursor の Settings → MCP で Notion の OAuth 認可を行う。
 4. Cursor / Claude Code に「AGENTS.md のブートストラップ手順に従い、PRD Phase 1 を開始して」と指示する。
-5. Vercel を連携する場合は ADR 0001 の SQLite の注意点を先に確認する。
+5. Vercel にリポジトリを連携する。DB・環境変数は不要（ダミーデータで動作。ADR 0001）。

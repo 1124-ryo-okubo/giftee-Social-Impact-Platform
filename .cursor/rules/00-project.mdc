@@ -17,5 +17,5 @@ alwaysApply: true
 - 決定事項は docs/adr/ に ADR を1ファイルで残す。
 
 ## 構成
-- PRD §39 のルート直下構成（app/, components/, modules/, integrations/national-qr/, i18n/, prisma/, reference/, tests/）。
+- PRD §39 のルート直下構成（app/, components/, modules/, integrations/national-qr/, i18n/, reference/, tests/）。DB は使わず、ダミーデータは固定シード + 共通ストア（ADR 0001）。
 - reference/ の元資料は上書きしない。
